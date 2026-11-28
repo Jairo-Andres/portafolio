@@ -111,14 +111,14 @@
       <header class="routes-head">
         <p class="ja-label section-kicker"><span class="nav-dots" aria-hidden="true"><i class="d-b"></i><i class="d-d"></i><i class="d-q"></i></span> <span data-i18n="routesKicker">Las rutas · Backend, Datos y QA</span></p>
         <h2 id="routes-title" class="ja-display" data-i18n="routesTitle">Proyectos</h2>
-        <p class="section-lead" data-i18n="routesLead">Cuatro proyectos publicados: cada uno tiene su repositorio, sus pruebas y su despliegue en planes gratis, y se abre desde aquí.</p>
+        <p class="section-lead" data-i18n="routesLead">Cinco proyectos publicados: cada uno tiene su repositorio, sus pruebas y su despliegue en planes gratis, y se abre desde aquí.</p>
       </header>
 
       <div class="carrusel" data-carousel>
       <div class="car-controles">
         <div class="car-indicador" aria-hidden="true">
-          <span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span>
-          <span data-count><b data-pos>1 / 4</b> <span class="car-etq" data-i18n="carLabelP">proyectos</span></span>
+          <span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span>
+          <span data-count><b data-pos>1 / 5</b> <span class="car-etq" data-i18n="carLabelP">proyectos</span></span>
         </div>
         <div class="car-botones">
           <button type="button" class="car-btn car-btn--prev" data-prev aria-label="Proyecto anterior" data-i18n-aria="carPrevP">‹</button>
@@ -158,6 +158,20 @@
             <a class="ja-btn ja-btn--primary" href="https://catalogo-whatsapp-sandy.vercel.app/" data-i18n="demoX">Abrir MiTiendaW</a>
             <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/catalogo-whatsapp" data-i18n="repo">Código en GitHub</a>
           </div>
+        </div>
+      </article>
+      <article class="route route--ia ja-card ja-card--raised" aria-labelledby="r-ia">
+        <span class="route-letter" aria-hidden="true">IA</span>
+        <figure class="route-shot"><img src="capturas/proyecto-lucas.webp" alt="Captura de Lucas AI: panel web de finanzas y conversación de ejemplo en WhatsApp" data-i18n-alt="altIA" width="800" height="450" loading="lazy" decoding="async"></figure>
+        <p class="ja-label route-kicker"><span class="ja-bullet bullet-ia" aria-hidden="true">IA</span> <span data-i18n="kickerIA">Línea IA · Agente con LLM</span></p>
+        <h3 id="r-ia">Lucas AI · WhatsApp Finance</h3>
+        <p data-i18n="sumIA">Un bot de WhatsApp para registrar gastos e ingresos escribiendo como a un amigo: «pagué 45 lucas de taxi». Entiende montos colombianos, notas de voz y fotos de recibos, lleva presupuestos por categoría, responde dudas de finanzas citando la fuente y arma un panel web con gráficas.</p>
+        <dl class="facts route-facts"><div><dt data-i18n="rfI1">Categoría acertada (reglas + LLM)</dt><dd>90 %</dd></div><div><dt data-i18n="rfI2">Solo reglas</dt><dd>55 %</dd></div><div><dt data-i18n="rfI3">Herramientas MCP</dt><dd>6</dd></div><div><dt data-i18n="rfI4">Pruebas pytest</dt><dd>81</dd></div></dl>
+        <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
+          <li>FastAPI</li><li>LangGraph</li><li>RAG · pgvector</li><li>Supabase</li><li>Whisper · Gemini</li><li>MCP</li><li>n8n</li><li>pytest</li><li>Docker</li>
+        </ul>
+        <div class="route-links">
+          <a class="ja-btn ja-btn--primary btn-ia" href="https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance" data-i18n="repoIA">Ver el código y la demo</a>
         </div>
       </article>
       <article class="route route--b ja-card ja-card--raised" aria-labelledby="r-b">

@@ -587,3 +587,12 @@ html { scroll-padding-top: var(--space-4); }
 .axe-ok { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); font-weight: var(--weight-bold); color: var(--status-good); }
 .route::before { z-index: 1; }
 @media (prefers-reduced-motion: reduce) { .route:hover .route-shot img { transform: none; } }
+
+/* Línea IA (Lucas AI): verde azulado de la paleta de gráficos */
+:root { --route-ia: #1BAF7A; --on-route-ia: #1A1D21; --ink-ia: #0B7A52; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --route-ia: #199E70; --on-route-ia: #121417; --ink-ia: #3DD6A0; } }
+:root[data-theme="dark"] { --route-ia: #199E70; --on-route-ia: #121417; --ink-ia: #3DD6A0; }
+.route--ia { --c: var(--route-ia); --ink: var(--ink-ia); }
+.bullet-ia { background: var(--route-ia); color: var(--on-route-ia); letter-spacing: 0.02em; }
+.btn-ia { background: var(--route-ia); color: var(--on-route-ia); }
+.btn-ia:hover { background: var(--route-ia); color: var(--on-route-ia); box-shadow: 3px 3px 0 var(--color-fg); }
