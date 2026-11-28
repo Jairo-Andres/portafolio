@@ -19,11 +19,11 @@ const EN = {
   mapTitle: "Line map",
   themeToLight: "Switch to light mode",
   themeToDark: "Switch to dark mode",
-  mlTitle: "One technology, several lines",
+  mlTitle: "My stack across several lines",
   mlLegend: "Interchange: the same technology serves more than one line",
   mlTeam: "A product",
   mlJunior: "built for your needs",
-  mlSub: "Every line ends in a product built for what you need.",
+  mlSub: "Explore the tools I master in each area and how several of them connect the three lines to build a complete product.",
   lineB: "Line B, Backend",
   lineD: "Line D, Data",
   lineQ: "Line Q, QA",
@@ -436,7 +436,21 @@ document.querySelectorAll("[data-carousel]").forEach((root) => {
   const web = sec.querySelectorAll("[data-pick]"), mov = sec.querySelectorAll("[data-pickm]");
   web.forEach((b) => b.addEventListener("click", () => pick("data-sel", "data-pick", web, b.getAttribute("data-pick"))));
   mov.forEach((b) => b.addEventListener("click", () => pick("data-selm", "data-pickm", mov, b.getAttribute("data-pickm"))));
-  if (window.IntersectionObserver) new IntersectionObserver((es) => sec.classList.toggle("is-paused", !es[0].isIntersecting)).observe(sec);
+  // Recorrido automático por las líneas; se detiene en cuanto la persona elige una
+  let visible = false, auto = !window.matchMedia("(prefers-reduced-motion: reduce)").matches, n = 0;
+  const ORDEN = ["all", "F", "D", "Q", "O"], ORDENM = ["F", "D", "Q", "O"];
+  const stop = () => { auto = false; sec.classList.remove("is-auto"); };
+  [...web, ...mov].forEach((b) => b.addEventListener("click", (e) => { if (e.isTrusted) stop(); }));
+  sec.addEventListener("pointerenter", () => { sec.dataset.hover = "1"; });
+  sec.addEventListener("pointerleave", () => { delete sec.dataset.hover; });
+  if (auto) sec.classList.add("is-auto");
+  setInterval(() => {
+    if (!auto || !visible || document.hidden || sec.dataset.hover || sec.contains(document.activeElement)) return;
+    n++;
+    pick("data-sel", "data-pick", web, ORDEN[n % ORDEN.length]);
+    pick("data-selm", "data-pickm", mov, ORDENM[n % ORDENM.length]);
+  }, 5000);
+  if (window.IntersectionObserver) new IntersectionObserver((es) => { visible = es[0].isIntersecting; sec.classList.toggle("is-paused", !visible); }).observe(sec);
 })();
 
 // Botón de modo claro / oscuro (se recuerda en este navegador)
