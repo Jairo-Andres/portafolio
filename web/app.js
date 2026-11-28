@@ -198,6 +198,24 @@ function apply(lang) {
     const es = remember(el, "aria", el.getAttribute("aria-label"));
     el.setAttribute("aria-label", en ? EN[el.dataset.i18nAria] ?? es : es);
   });
+  // Mapa de líneas y hero: frases sin data-i18n (diccionario en oficina-tren.js).
+  const FR = window.FRASES_EN || {};
+  const trTxt = (k) => FR[k] || (/^También en /.test(k) ? "Also in " + k.slice(11).replace(/Datos e IA/g, "Data & AI") : (/ · /.test(k) && k.includes("Datos e IA") ? k.replace(/Datos e IA/g, "Data & AI") : null));
+  document.querySelectorAll(".mapa-lineas, .hero-tren").forEach((root) => {
+    [root, ...root.querySelectorAll("[aria-label]")].forEach((el) => {
+      if (!el.hasAttribute("aria-label") || el.dataset.i18nAria) return;
+      const es = remember(el, "aria", el.getAttribute("aria-label"));
+      el.setAttribute("aria-label", en ? FR[es] ?? es : es);
+    });
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      if (n.parentElement.closest("[data-i18n],[data-i18n-html]")) continue;
+      const es = remember(n, "text", n.nodeValue);
+      const k = es.trim(), t = en && k ? trTxt(k) : null;
+      n.nodeValue = t ? es.replace(k, t) : es;
+    }
+  });
+
   // Los proyectos también aceptan ?lang=en: el enlace conserva el idioma elegido.
   document.querySelectorAll("[data-lang-link]").forEach((el) => {
     const url = new URL(el.getAttribute("href"), location.href);
