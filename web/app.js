@@ -120,7 +120,7 @@ const EN = {
   rfI3: "MCP tools",
   rfI4: "pytest tests",
   demoIA: "Try the demo",
-  altIA: "Screenshot of Lucas AI: finance web dashboard and a sample WhatsApp conversation",
+  altIA: "Screenshot of the Lucas AI web demo: project overview and WhatsApp-style chat",
   rfQ1: "Websites audited",
   rfQ2: "Weeks measured",
   rfQ3: "Max. pages per site",
