@@ -8,16 +8,16 @@
   };
   const IDX = { fs: 0, d: 1, q: 2 };
   const PANEL_CSS = `
-  .panel{box-sizing:border-box;margin-top:16px;background:#1A1D22;border-left:6px solid var(--a);border-radius:10px;padding:18px 22px;display:flex;flex-direction:column;gap:10px;color:#F2F2F2;font-family:'Atkinson Hyperlegible',sans-serif}
-  .panel .ph{margin:0;font-family:Overpass,sans-serif;font-weight:800;font-size:24px;line-height:1.1;color:var(--a)}
-  .panel p{margin:0;font-size:15px;line-height:1.5;color:#D5D8DC}
+  .panel{box-sizing:border-box;margin-top:16px;background:var(--ot-surface,#1A1D22);border-left:6px solid var(--a);border-radius:10px;padding:18px 22px;display:flex;flex-direction:column;gap:10px;color:var(--ot-fg,#F2F2F2);font-family:'Atkinson Hyperlegible',sans-serif}
+  .panel .ph{margin:0;font-family:Overpass,sans-serif;font-weight:800;font-size:24px;line-height:1.1;color:color-mix(in srgb,var(--a) var(--ot-mix,100%),#121417)}
+  .panel p{margin:0;font-size:15px;line-height:1.5;color:var(--ot-muted,#D5D8DC)}
   .chips{display:flex;flex-wrap:wrap;gap:6px}
-  .chip{font-family:'Atkinson Hyperlegible Mono',monospace;font-size:12px;padding:4px 8px;border-radius:4px;background:#121417;border-bottom:2px solid var(--a);color:#E6E8EB}
+  .chip{font-family:'Atkinson Hyperlegible Mono',monospace;font-size:12px;padding:4px 8px;border-radius:4px;background:var(--ot-chip,#121417);border-bottom:2px solid var(--a);color:var(--ot-fg,#E6E8EB)}
   .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
   .lnk{min-height:44px;padding:0 18px;border-radius:6px;background:var(--a);color:#121417;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:8px}
-  .resume{min-height:44px;padding:0 16px;border-radius:6px;border:2px solid #6B7078;background:transparent;color:#F2F2F2;font-weight:700;cursor:pointer;font:inherit;font-weight:700}
-  .chip.stat{font-size:13px;padding:6px 10px}.chip.stat b{font-family:Overpass,sans-serif;font-weight:900;font-size:15px;margin-right:2px}.hint{font-family:'Atkinson Hyperlegible Mono',monospace;font-size:12px;color:#8A9098}
-  .lnk:focus-visible,.resume:focus-visible{outline:3px solid #fff;outline-offset:3px}`;
+  .resume{min-height:44px;padding:0 16px;border-radius:6px;border:2px solid var(--ot-border,#6B7078);background:transparent;color:var(--ot-fg,#F2F2F2);font-weight:700;cursor:pointer;font:inherit;font-weight:700}
+  .chip.stat{font-size:13px;padding:6px 10px}.chip.stat b{font-family:Overpass,sans-serif;font-weight:900;font-size:15px;margin-right:2px}.hint{font-family:'Atkinson Hyperlegible Mono',monospace;font-size:12px;color:var(--ot-hint,#8A9098)}
+  .lnk:focus-visible,.resume:focus-visible{outline:3px solid var(--ot-fg,#fff);outline-offset:3px}`;
 
   class OficinaTren {
     constructor(host, opts) {
@@ -57,9 +57,9 @@
     }
     panel() {
       const a = this.active;
-      const cur = a ? INFO[a] : { accent: '#3FBF5A', title: 'Ingeniero de Sistemas en formación', blurb: 'Último semestre en la Pontificia Universidad Javeriana. En cada estación dejo lo que construyo: 6 proyectos y 3 juegos publicados, con su código abierto en GitHub.', techs: [], stats: [['6', 'proyectos', '#F2F2F2'], ['3', 'juegos', '#F2F2F2'], ['FS', 'Full-stack', '#6E9CF5'], ['D', 'Datos e IA', '#F2B705'], ['Q', 'QA', '#F06AAE']] };
+      const cur = a ? INFO[a] : { accent: '#3FBF5A', title: 'Ingeniero de Sistemas', blurb: 'Cada una de las estaciones que componen este recorrido es un área de mi trabajo: construyo productos completos de la base de datos a la pantalla, convierto datos en decisiones y automatizaciones con IA, y pruebo que todo funcione antes de entregarlo.', techs: [], stats: [['FS', 'Full-stack', '#6E9CF5'], ['D', 'Datos e IA', '#F2B705'], ['Q', 'QA', '#F06AAE']] };
       return '<div class="panel" aria-live="polite" style="--a:' + cur.accent + '"><p class="ph">' + cur.title + '</p><p>' + cur.blurb + '</p>' +
-        '<div class="chips">' + (cur.stats ? cur.stats.map((t) => '<span class="chip stat" style="border-bottom-color:' + t[2] + '"><b style="color:' + t[2] + '">' + t[0] + '</b> ' + t[1] + '</span>').join('') : cur.techs.map((t) => '<span class="chip">' + t + '</span>').join('')) + '</div>' +
+        '<div class="chips">' + (cur.stats ? cur.stats.map((t) => '<span class="chip stat" style="border-bottom-color:' + t[2] + '"><b style="color:color-mix(in srgb,' + t[2] + ' var(--ot-mix,100%),#121417)">' + t[0] + '</b> ' + t[1] + '</span>').join('') : cur.techs.map((t) => '<span class="chip">' + t + '</span>').join('')) + '</div>' +
         '<div class="actions">' + (a ? '<a class="lnk" href="' + this.opts.projectsHref + '">Ver los proyectos de esta línea <span aria-hidden="true">→</span></a><button type="button" class="resume" data-resume>Seguir el recorrido</button>' : '<span class="hint">Toca un cuarto para ver qué hago en cada línea</span>') + '</div></div>';
     }
     render() {
