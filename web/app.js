@@ -113,6 +113,22 @@ const EN = {
   privacy: "Privacy",
   rights: "All rights reserved.",
   carLabelP: "projects",
+  rfQ1: "Websites audited",
+  rfQ2: "Weeks measured",
+  rfQ3: "Max. pages per site",
+  rfQ4: "pytest tests",
+  rfB1: "Sources unified",
+  rfB2: "Providers in the archive",
+  rfB3: "Endpoints",
+  rfB4: "pytest tests",
+  rfD1: "Live findings",
+  rfD2: "EPS compared",
+  rfD3: "Data since",
+  rfD4: "Tests (Vitest + pytest)",
+  tAxe0: "0 axe violations (WCAG 2.2 AA)",
+  altQ: "Screenshot of Radar .gov.co: radar with the 30 websites and the average score",
+  altD: "Screenshot of The waiting room: queue display with the average waiting days",
+  altX: "Screenshot of MiTiendaW: sample store with its product catalog",
   carLabelG: "games",
   carPrevP: "Previous project",
   carNextP: "Next project",
@@ -150,6 +166,10 @@ function apply(lang) {
   document.querySelectorAll("[data-i18n-html]").forEach((el) => {
     const es = remember(el, "html", el.innerHTML);
     el.innerHTML = en ? EN[el.dataset.i18nHtml] ?? es : es;
+  });
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    const es = remember(el, "alt", el.getAttribute("alt"));
+    el.setAttribute("alt", en ? EN[el.dataset.i18nAlt] ?? es : es);
   });
   document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
     const es = remember(el, "aria", el.getAttribute("aria-label"));

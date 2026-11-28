@@ -128,9 +128,11 @@
       <div data-track class="car-pista" tabindex="0" role="region" aria-label="Proyectos" data-i18n-aria="tabProjects">
       <article class="route route--q ja-card ja-card--raised" aria-labelledby="r-q">
         <span class="route-letter" aria-hidden="true">Q</span>
+        <figure class="route-shot"><img src="capturas/proyecto-radar.webp" alt="Captura del Radar .gov.co: radar con los 30 portales y la nota promedio" data-i18n-alt="altQ" width="640" height="360" loading="lazy" decoding="async"></figure>
         <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--q" aria-hidden="true">Q</span> <span data-i18n="kickerQ">Línea Q · QA</span></p>
         <h3 id="r-q">Radar .gov.co</h3>
         <p data-i18n="sumQ">Una auditoría semanal y automática de 30 portales públicos colombianos: accesibilidad (WCAG 2.1 AA), versión móvil, rendimiento y buenas prácticas, publicada como ranking. Solo tráfico de visitante normal: pocas páginas por sitio, con pausas y respetando robots.txt.</p>
+        <dl class="facts route-facts"><div><dt data-i18n="rfQ1">Portales auditados</dt><dd>30</dd></div><div><dt data-i18n="rfQ2">Semanas medidas</dt><dd>8</dd></div><div><dt data-i18n="rfQ3">Páginas máx. por sitio</dt><dd>3</dd></div><div><dt data-i18n="rfQ4">Pruebas pytest</dt><dd>58</dd></div></dl>
         <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
           <li>Python</li><li>Playwright</li><li>axe-core</li><li>Lighthouse</li><li>pytest</li><li>GitHub Actions</li><li>Vercel</li>
         </ul>
@@ -141,11 +143,14 @@
       </article>
       <article class="route route--x ja-card ja-card--raised" aria-labelledby="r-x">
         <span class="route-letter" aria-hidden="true">BQ</span>
+        <figure class="route-shot"><img src="capturas/proyecto-mitiendaw.webp" alt="Captura de MiTiendaW: tienda de ejemplo con su catálogo de productos" data-i18n-alt="altX" width="640" height="360" loading="lazy" decoding="async"></figure>
         <div class="route-x-main">
           <p class="ja-label route-kicker"><span class="ja-bullet bullet-x" aria-hidden="true">BQ</span> <span data-i18n="kickerX">Estación de transbordo · Full-stack</span></p>
           <h3 id="r-x">MiTiendaW</h3>
           <p data-i18n="sumX">Una plataforma para que un emprendimiento cree su catálogo con link propio y reciba los pedidos armados en WhatsApp: el cliente no se registra ni paga en la web. El vendedor administra su tienda, productos, fotos, stock y ventas, y el administrador aprueba o suspende tiendas.</p>
           <p class="route-x-rel" data-i18n="relX">Aquí se cruzan las líneas B y Q: el backend vive en la base de datos (Supabase con RLS en todas las tablas) y cada regla de seguridad tiene una prueba que intenta romperla.</p>
+          <dl class="facts route-facts"><div><dt data-i18n="tUnit">Unitarias</dt><dd>17</dd></div><div><dt data-i18n="tDb">Seguridad de la base</dt><dd>42</dd></div><div><dt data-i18n="tApi">API HTTP real</dt><dd>10</dd></div><div><dt data-i18n="tE2e">De punta a punta</dt><dd>9</dd></div></dl>
+          <p class="axe-ok"><span class="status-dot" aria-hidden="true"></span><span data-i18n="tAxe0">0 incumplimientos axe (WCAG 2.2 AA)</span></p>
           <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
             <li>Next.js</li><li>TypeScript</li><li>Supabase · Postgres · RLS</li><li>Tailwind CSS</li><li>Zod</li><li>Vitest</li><li>Playwright + axe</li><li>GitHub Actions</li><li>Vercel</li>
           </ul>
@@ -154,22 +159,20 @@
             <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/catalogo-whatsapp" data-i18n="repo">Código en GitHub</a>
           </div>
         </div>
-        <div class="tests-wrap">
-          <h4 class="ja-label" data-i18n="testsLabel">Pruebas automatizadas</h4>
-          <dl class="tests">
-            <div><dt data-i18n="tUnit">Unitarias</dt><dd>17</dd></div>
-            <div><dt data-i18n="tDb">Seguridad de la base</dt><dd>42</dd></div>
-            <div><dt data-i18n="tApi">API HTTP real</dt><dd>10</dd></div>
-            <div><dt data-i18n="tE2e">De punta a punta</dt><dd>9</dd></div>
-            <div class="tests-axe"><dt data-i18n="tAxe">Incumplimientos axe (WCAG 2.2 AA)</dt><dd>0</dd></div>
-          </dl>
-        </div>
       </article>
       <article class="route route--b ja-card ja-card--raised" aria-labelledby="r-b">
         <span class="route-letter" aria-hidden="true">B</span>
+        <figure class="route-shot route-shot--term" aria-hidden="true">
+          <pre><span class="t-p">$</span> curl …/ranking?especialidad=pediatría
+<span class="t-k">{</span> <span class="t-s">"unidad"</span>: …, <span class="t-s">"dias_espera"</span>: …,
+  <span class="t-s">"periodo"</span>: …, <span class="t-s">"historico"</span>: false <span class="t-k">}</span>
+<span class="t-c"># /hospitales · /oportunidad · /resumen
+# /ranking · /especialidades · /estado</span></pre>
+        </figure>
         <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--b" aria-hidden="true">B</span> <span data-i18n="kickerB">Línea B · Backend</span></p>
         <h3 id="r-b" data-i18n="titleB">API de oportunidad de citas</h3>
         <p data-i18n="sumB">Algunos hospitales públicos publican en datos.gov.co cuántos días espera un paciente por una cita, cada uno con columnas, periodos y formatos distintos. Un ETL en pandas los descarga, limpia y unifica (junto con el archivo Clicsalud 2016–2021) y una API REST los sirve.</p>
+        <dl class="facts route-facts"><div><dt data-i18n="rfB1">Fuentes unificadas</dt><dd>7</dd></div><div><dt data-i18n="rfB2">IPS en el histórico</dt><dd>≈5.400</dd></div><div><dt data-i18n="rfB3">Endpoints</dt><dd>9</dd></div><div><dt data-i18n="rfB4">Pruebas pytest</dt><dd>49</dd></div></dl>
         <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
           <li>FastAPI</li><li>PostgreSQL · Supabase</li><li>pandas</li><li>Docker</li><li>pytest</li><li>GitHub Actions</li><li>Render</li>
         </ul>
@@ -182,9 +185,11 @@
       </article>
       <article class="route route--d ja-card ja-card--raised" aria-labelledby="r-d">
         <span class="route-letter" aria-hidden="true">D</span>
+        <figure class="route-shot"><img src="capturas/proyecto-sala.webp" alt="Captura de La sala de espera: turnero con el promedio de días de espera" data-i18n-alt="altD" width="640" height="360" loading="lazy" decoding="async"></figure>
         <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--d" aria-hidden="true">D</span> <span data-i18n="kickerD">Línea D · Datos</span></p>
         <h3 id="r-d" data-i18n="titleD">La sala de espera</h3>
         <p data-i18n="sumD">Un dashboard que consume la API y muestra cuántos días espera un paciente por una cita médica, según lo que publica cada hospital: turnero, relojes, una silla por cada día de espera y gráficos explorables, sin sacar conclusiones que los datos no sostienen.</p>
+        <dl class="facts route-facts"><div><dt data-i18n="rfD1">Hallazgos en vivo</dt><dd>4</dd></div><div><dt data-i18n="rfD2">EPS comparadas</dt><dd>3</dd></div><div><dt data-i18n="rfD3">Datos desde</dt><dd>2016</dd></div><div><dt data-i18n="rfD4">Pruebas (Vitest + pytest)</dt><dd>76</dd></div></dl>
         <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
           <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Vitest</li><li>Vercel</li>
         </ul>

@@ -562,3 +562,28 @@ html { scroll-padding-top: var(--space-4); }
   .car-pista--juegos { flex-wrap: wrap; overflow: visible; scroll-snap-type: none; margin: 0; padding: 0; }
   .car-pista--juegos > * { flex: 1 1 340px; }
 }
+
+/* ==========================================================================
+   v7: tarjetas de proyecto más completas: captura arriba y fila de cifras
+   ========================================================================== */
+.route-shot {
+  margin: calc(-1 * var(--space-6)) calc(-1 * var(--space-5)) 0; /* llega a los bordes de la tarjeta */
+  aspect-ratio: 16 / 9; overflow: hidden; border-bottom: var(--border-2) solid var(--color-fg);
+  background: var(--device);
+}
+.route-shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform var(--duration-slow) var(--ease-out); }
+.route:hover .route-shot img { transform: scale(1.03); }
+.route--x .route-shot { margin-top: calc(-1 * var(--space-6) - var(--route-stroke)); }
+.route-shot--term { display: grid; align-items: center; background: #0E1013; }
+.route-shot--term pre {
+  margin: 0; padding: var(--space-4) var(--space-5); overflow: hidden; white-space: pre-wrap;
+  font: 0.78rem / 1.6 var(--font-mono); color: #E6E8EB;
+}
+.t-p { color: #3FB950; font-weight: 700; } .t-s { color: #7FA8FF; } .t-k { color: #F2B705; } .t-c { color: #A2A9B1; }
+.route-facts { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+.route-facts div { padding: var(--space-2) var(--space-3); }
+.route-facts dd { font-size: var(--text-xl); color: var(--ink, var(--color-fg)); }
+.route--b { --ink: var(--ink-b); } .route--d { --ink: var(--ink-d); } .route--q { --ink: var(--ink-q); } .route--x { --ink: var(--ink-x); }
+.axe-ok { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); font-weight: var(--weight-bold); color: var(--status-good); }
+.route::before { z-index: 1; }
+@media (prefers-reduced-motion: reduce) { .route:hover .route-shot img { transform: none; } }
