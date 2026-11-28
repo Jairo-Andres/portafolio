@@ -112,6 +112,12 @@ const EN = {
   terms: "Terms of use",
   privacy: "Privacy",
   rights: "All rights reserved.",
+  carLabelP: "projects",
+  carLabelG: "games",
+  carPrevP: "Previous project",
+  carNextP: "Next project",
+  carPrevG: "Previous game",
+  carNextG: "Next game",
   visitsLoading: "Counting visits…",
   visitsError: "Couldn't load the counter.",
   footerSrc: "Each project's code has its own license in its repository.",
@@ -328,4 +334,31 @@ botonContador.addEventListener("click", async () => {
   salida.textContent = en
     ? `${n(c.visitas)} visits · ${n(c.personas)} people`
     : `${n(c.visitas)} visitas · ${n(c.personas)} personas`;
+});
+
+// Carruseles (Proyectos siempre; Juegos solo en móvil). El indicador marca la última
+// tarjeta al llegar al final, porque en escritorio el scroll no cae en un múltiplo exacto.
+document.querySelectorAll("[data-carousel]").forEach((root) => {
+  const track = root.querySelector("[data-track]");
+  const cards = [...track.children];
+  const dots = root.querySelectorAll("[data-dot]");
+  const pos = root.querySelector("[data-pos]");
+  const prev = root.querySelector("[data-prev]");
+  const next = root.querySelector("[data-next]");
+  const step = () => cards[0].offsetWidth + (parseFloat(getComputedStyle(track).columnGap) || 0);
+  const update = () => {
+    const max = track.scrollWidth - track.clientWidth;
+    const alFinal = track.scrollLeft >= max - 4;
+    const i = alFinal ? cards.length - 1 : Math.min(cards.length - 1, Math.round(track.scrollLeft / step()));
+    dots.forEach((d, k) => d.classList.toggle("is-active", k === i));
+    pos.textContent = `${i + 1} / ${cards.length}`;
+    prev.disabled = track.scrollLeft <= 4;
+    next.disabled = max <= 4 || alFinal;
+  };
+  const mover = (dir) => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: reduceMotion.matches ? "auto" : "smooth" });
+  prev.addEventListener("click", () => mover(-1));
+  next.addEventListener("click", () => mover(1));
+  track.addEventListener("scroll", update, { passive: true });
+  addEventListener("resize", update);
+  update();
 });

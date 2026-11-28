@@ -502,3 +502,63 @@ html { scroll-padding-top: var(--space-4); }
 .secret:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
 .visitas { display: inline-block; margin-left: var(--space-2); padding: 0.1em 0.6em; border-radius: var(--radius-pill); background: var(--color-surface-2); color: var(--color-fg); font: var(--weight-bold) var(--text-xs) / 1.6 var(--font-mono); }
 .visitas[hidden] { display: none; }
+
+/* ==========================================================================
+   v6: Proyectos en carrusel horizontal (scroll-snap) y juegos en fila
+   (carrusel solo en móvil). El orden está en el HTML para que el foco
+   con teclado coincida con lo que se ve.
+   ========================================================================== */
+.routes { display: grid; grid-template-columns: minmax(0, 1fr); }
+.carrusel { display: grid; gap: var(--space-4); min-width: 0; }
+.car-controles { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.car-indicador { display: flex; align-items: center; gap: 6px; }
+[data-dot] { display: block; width: 8px; height: 8px; border-radius: 4px; background: var(--color-border-strong); transition: width .2s var(--ease-out), background-color .2s; }
+[data-dot].is-active { width: 22px; background: var(--color-fg); }
+[data-count] { margin-left: var(--space-2); font: var(--text-sm) / 1 var(--font-mono); color: var(--color-fg-muted); white-space: nowrap; }
+[data-count] b { color: var(--color-fg); }
+.car-botones { display: flex; gap: var(--space-2); }
+.car-btn {
+  width: 44px; height: 44px; display: grid; place-items: center; padding: 0; cursor: pointer;
+  border-radius: var(--radius-md); font: var(--weight-bold) 1.6rem / 1 var(--font-body);
+}
+.car-btn--prev { background: transparent; color: var(--color-fg); border: var(--border-2) solid var(--color-border-strong); }
+.car-btn--prev:hover { background: var(--color-surface-2); }
+.car-btn--next { background: var(--color-accent); color: var(--color-on-accent); border: var(--border-2) solid var(--color-accent); }
+.car-btn--next:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); }
+.car-btn:disabled { opacity: 0.45; cursor: default; }
+.car-btn:focus-visible, .car-pista:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+
+.car-pista {
+  display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+  padding: 4px 10px 14px 4px; margin: -4px -10px 0 -4px; /* aire para la sombra de color de las tarjetas */
+  scrollbar-width: thin; scrollbar-color: var(--color-border-strong) transparent;
+}
+.car-pista > * { flex: 0 0 370px; scroll-snap-align: start; min-width: 0; }
+@media (prefers-reduced-motion: no-preference) { .car-pista { scroll-behavior: smooth; } }
+
+/* Las tarjetas de proyecto dentro del carrusel: una columna, mismo alto */
+.car-pista .route, .car-pista .route--x { grid-column: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; align-content: start; }
+.car-pista .route--x .route-letter { font-size: 7rem; }
+.car-pista .route .route-links { margin-top: auto; }
+
+/* Juegos: siempre una columna por tarjeta (pantalla arriba, ficha abajo) */
+.car-pista--juegos .game { grid-template-columns: minmax(0, 1fr); align-content: start; }
+.car-pista--juegos .game-media,
+.car-pista--juegos .game--g .game-media { order: 0; border-left: 0; border-right: 0; border-bottom: var(--border-2) solid var(--color-fg); padding: var(--space-8) var(--space-5) var(--space-10); }
+.car-pista--juegos .game--g .tilt { --ry: -12deg; }
+.car-pista--juegos .game--g:hover .tilt, .car-pista--juegos .game--g:focus-within .tilt { --ry: -4deg; }
+.car-pista--juegos .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.car-pista--juegos .game-body { padding: var(--space-6) var(--space-5) var(--space-8); }
+
+@media (max-width: 640px) {
+  .car-pista { gap: 14px; scrollbar-width: none; }
+  .car-pista::-webkit-scrollbar { display: none; }
+  .car-pista > * { flex-basis: 300px; }
+  .car-etq { display: none; }
+}
+/* Escritorio: los juegos van en una fila de 3 (sin carrusel) */
+@media (min-width: 641px) {
+  .carrusel--movil .car-controles { display: none; }
+  .car-pista--juegos { flex-wrap: wrap; overflow: visible; scroll-snap-type: none; margin: 0; padding: 0; }
+  .car-pista--juegos > * { flex: 1 1 340px; }
+}

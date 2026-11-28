@@ -114,36 +114,18 @@
         <p class="section-lead" data-i18n="routesLead">Cuatro proyectos publicados: cada uno tiene su repositorio, sus pruebas y su despliegue en planes gratis, y se abre desde aquí.</p>
       </header>
 
-      <article class="route route--b ja-card ja-card--raised" aria-labelledby="r-b">
-        <span class="route-letter" aria-hidden="true">B</span>
-        <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--b" aria-hidden="true">B</span> <span data-i18n="kickerB">Línea B · Backend</span></p>
-        <h3 id="r-b" data-i18n="titleB">API de oportunidad de citas</h3>
-        <p data-i18n="sumB">Algunos hospitales públicos publican en datos.gov.co cuántos días espera un paciente por una cita, cada uno con columnas, periodos y formatos distintos. Un ETL en pandas los descarga, limpia y unifica (junto con el archivo Clicsalud 2016–2021) y una API REST los sirve.</p>
-        <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-          <li>FastAPI</li><li>PostgreSQL · Supabase</li><li>pandas</li><li>Docker</li><li>pytest</li><li>GitHub Actions</li><li>Render</li>
-        </ul>
-        <p class="ja-card__meta" data-i18n="noteB">Plan gratis: la primera petición puede tardar hasta un minuto mientras la API despierta.</p>
-        <div class="route-links">
-          <a class="ja-btn ja-btn--primary" href="https://datos-abiertos-citas-api.onrender.com" data-i18n="demoB">Abrir la API</a>
-          <a class="ja-btn ja-btn--secondary" href="https://datos-abiertos-citas-api.onrender.com/docs" data-i18n="docsB">Documentación</a>
-          <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/datos-abiertos-citas-api" data-i18n="repo">Código en GitHub</a>
+      <div class="carrusel" data-carousel>
+      <div class="car-controles">
+        <div class="car-indicador" aria-hidden="true">
+          <span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span>
+          <span data-count><b data-pos>1 / 4</b> <span class="car-etq" data-i18n="carLabelP">proyectos</span></span>
         </div>
-      </article>
-
-      <article class="route route--d ja-card ja-card--raised" aria-labelledby="r-d">
-        <span class="route-letter" aria-hidden="true">D</span>
-        <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--d" aria-hidden="true">D</span> <span data-i18n="kickerD">Línea D · Datos</span></p>
-        <h3 id="r-d" data-i18n="titleD">La sala de espera</h3>
-        <p data-i18n="sumD">Un dashboard que consume la API y muestra cuántos días espera un paciente por una cita médica, según lo que publica cada hospital: turnero, relojes, una silla por cada día de espera y gráficos explorables, sin sacar conclusiones que los datos no sostienen.</p>
-        <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-          <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Vitest</li><li>Vercel</li>
-        </ul>
-        <div class="route-links">
-          <a class="ja-btn ja-btn--primary" href="/sala/" data-lang-link data-i18n="demoD">Entrar a la sala</a>
-          <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/sala-de-espera" data-i18n="repo">Código en GitHub</a>
+        <div class="car-botones">
+          <button type="button" class="car-btn car-btn--prev" data-prev aria-label="Proyecto anterior" data-i18n-aria="carPrevP">‹</button>
+          <button type="button" class="car-btn car-btn--next" data-next aria-label="Proyecto siguiente" data-i18n-aria="carNextP">›</button>
         </div>
-      </article>
-
+      </div>
+      <div data-track class="car-pista" tabindex="0" role="region" aria-label="Proyectos" data-i18n-aria="tabProjects">
       <article class="route route--q ja-card ja-card--raised" aria-labelledby="r-q">
         <span class="route-letter" aria-hidden="true">Q</span>
         <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--q" aria-hidden="true">Q</span> <span data-i18n="kickerQ">Línea Q · QA</span></p>
@@ -157,7 +139,6 @@
           <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/radar-gov-co" data-i18n="repo">Código en GitHub</a>
         </div>
       </article>
-
       <article class="route route--x ja-card ja-card--raised" aria-labelledby="r-x">
         <span class="route-letter" aria-hidden="true">BQ</span>
         <div class="route-x-main">
@@ -184,6 +165,36 @@
           </dl>
         </div>
       </article>
+      <article class="route route--b ja-card ja-card--raised" aria-labelledby="r-b">
+        <span class="route-letter" aria-hidden="true">B</span>
+        <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--b" aria-hidden="true">B</span> <span data-i18n="kickerB">Línea B · Backend</span></p>
+        <h3 id="r-b" data-i18n="titleB">API de oportunidad de citas</h3>
+        <p data-i18n="sumB">Algunos hospitales públicos publican en datos.gov.co cuántos días espera un paciente por una cita, cada uno con columnas, periodos y formatos distintos. Un ETL en pandas los descarga, limpia y unifica (junto con el archivo Clicsalud 2016–2021) y una API REST los sirve.</p>
+        <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
+          <li>FastAPI</li><li>PostgreSQL · Supabase</li><li>pandas</li><li>Docker</li><li>pytest</li><li>GitHub Actions</li><li>Render</li>
+        </ul>
+        <p class="ja-card__meta" data-i18n="noteB">Plan gratis: la primera petición puede tardar hasta un minuto mientras la API despierta.</p>
+        <div class="route-links">
+          <a class="ja-btn ja-btn--primary" href="https://datos-abiertos-citas-api.onrender.com" data-i18n="demoB">Abrir la API</a>
+          <a class="ja-btn ja-btn--secondary" href="https://datos-abiertos-citas-api.onrender.com/docs" data-i18n="docsB">Documentación</a>
+          <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/datos-abiertos-citas-api" data-i18n="repo">Código en GitHub</a>
+        </div>
+      </article>
+      <article class="route route--d ja-card ja-card--raised" aria-labelledby="r-d">
+        <span class="route-letter" aria-hidden="true">D</span>
+        <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--d" aria-hidden="true">D</span> <span data-i18n="kickerD">Línea D · Datos</span></p>
+        <h3 id="r-d" data-i18n="titleD">La sala de espera</h3>
+        <p data-i18n="sumD">Un dashboard que consume la API y muestra cuántos días espera un paciente por una cita médica, según lo que publica cada hospital: turnero, relojes, una silla por cada día de espera y gráficos explorables, sin sacar conclusiones que los datos no sostienen.</p>
+        <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
+          <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Vitest</li><li>Vercel</li>
+        </ul>
+        <div class="route-links">
+          <a class="ja-btn ja-btn--primary" href="/sala/" data-lang-link data-i18n="demoD">Entrar a la sala</a>
+          <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/sala-de-espera" data-i18n="repo">Código en GitHub</a>
+        </div>
+      </article>
+      </div>
+      </div>
     </section>
 
     <section class="games ja-topo" id="juegos" aria-labelledby="games-title">
@@ -200,6 +211,18 @@
       </ol>
 
       <!-- Atínele · Línea F -->
+      <div class="carrusel carrusel--movil" data-carousel>
+      <div class="car-controles">
+        <div class="car-indicador" aria-hidden="true">
+          <span data-dot></span><span data-dot></span><span data-dot></span>
+          <span data-count><b data-pos>1 / 3</b> <span class="car-etq" data-i18n="carLabelG">juegos</span></span>
+        </div>
+        <div class="car-botones">
+          <button type="button" class="car-btn car-btn--prev" data-prev aria-label="Juego anterior" data-i18n-aria="carPrevG">‹</button>
+          <button type="button" class="car-btn car-btn--next" data-next aria-label="Juego siguiente" data-i18n-aria="carNextG">›</button>
+        </div>
+      </div>
+      <div data-track class="car-pista car-pista--juegos" tabindex="0" role="region" aria-label="Juegos" data-i18n-aria="tabGames">
       <article class="game game--f" id="g-atinele" aria-labelledby="t-atinele">
         <div class="game-media" aria-hidden="true">
           <div class="tilt phones">
@@ -234,8 +257,6 @@
           </div>
         </div>
       </article>
-
-      <!-- La mina sin fondo · Línea G -->
       <article class="game game--g" id="g-mina" aria-labelledby="t-mina">
         <div class="game-media" aria-hidden="true">
           <div class="tilt screens">
@@ -268,8 +289,6 @@
           </div>
         </div>
       </article>
-
-      <!-- TrailMates · Línea 3D -->
       <article class="game game--t" id="g-trailmates" aria-labelledby="t-trailmates">
         <div class="game-media" aria-hidden="true">
           <div class="tilt screens">
@@ -311,6 +330,8 @@
           </div>
         </div>
       </article>
+      </div>
+      </div>
     </section>
   </main>
 
