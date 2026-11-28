@@ -128,7 +128,7 @@ const EN = {
   tAxe0: "0 axe violations (WCAG 2.2 AA)",
   altQ: "Screenshot of Radar .gov.co: radar with the 30 websites and the average score",
   altD: "Screenshot of The waiting room: queue display with the average waiting days",
-  altX: "Screenshot of MiTiendaW: sample store with its product catalog",
+  altX: "Screenshot of MiTiendaW: the Manos de Barro sample store with its product catalog",
   carLabelG: "games",
   carPrevP: "Previous project",
   carNextP: "Next project",
