@@ -57,10 +57,10 @@
     }
     panel() {
       const a = this.active;
-      const cur = a ? INFO[a] : { accent: '#3FBF5A', title: 'Ingeniero de Sistemas', blurb: 'Cada una de las estaciones que componen este recorrido es un área de mi trabajo: en un entorno de desarrollo, diseño y testing, trabajo para crear soluciones efectivas y de calidad.', techs: [], stats: [['FS', 'Full-stack', '#6E9CF5'], ['D', 'Datos e IA', '#F2B705'], ['Q', 'QA', '#F06AAE']] };
+      const cur = a ? INFO[a] : { accent: '#3FBF5A', title: 'Ingeniero de Sistemas', blurb: 'Cada estación de este recorrido representa una de mis líneas de enfoque de mi perfil técnico. Explora cada una de las tecnologías que utilizo para construir productos sólidos de principio a fin.', techs: [], stats: [['FS', 'Full-stack', '#6E9CF5'], ['D', 'Datos e IA', '#F2B705'], ['Q', 'QA', '#F06AAE']] };
       return '<div class="panel" aria-live="polite" style="--a:' + cur.accent + '"><p class="ph">' + cur.title + '</p><p>' + cur.blurb + '</p>' +
         '<div class="chips">' + (cur.stats ? cur.stats.map((t) => '<span class="chip stat" style="border-bottom-color:' + t[2] + '"><b style="color:color-mix(in srgb,' + t[2] + ' var(--ot-mix,100%),#121417)">' + t[0] + '</b> ' + t[1] + '</span>').join('') : cur.techs.map((t) => '<span class="chip">' + t + '</span>').join('')) + '</div>' +
-        '<div class="actions">' + (a ? '<a class="lnk" href="' + this.opts.projectsHref + '">Ver los proyectos de esta línea <span aria-hidden="true">→</span></a><button type="button" class="resume" data-resume>Seguir el recorrido</button>' : '<span class="hint">Toca un cuarto para ver qué hago en cada línea</span>') + '</div></div>';
+        '<div class="actions">' + (a ? '<a class="lnk" href="' + this.opts.projectsHref + '">Ver los proyectos de esta línea <span aria-hidden="true">→</span></a><button type="button" class="resume" data-resume>Seguir el recorrido</button>' : '<span class="hint">Da click a una ficha para ver qué hago en cada línea</span>') + '</div></div>';
     }
     render() {
       const V = VARIANTS[this.variant], v = this.vals();
