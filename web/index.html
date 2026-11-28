@@ -134,7 +134,7 @@
         <p data-i18n="sumQ">Una auditoría semanal y automática de 30 portales públicos colombianos: accesibilidad (WCAG 2.1 AA), versión móvil, rendimiento y buenas prácticas, publicada como ranking. Solo tráfico de visitante normal: pocas páginas por sitio, con pausas y respetando robots.txt.</p>
         <dl class="facts route-facts"><div><dt data-i18n="rfQ1">Portales auditados</dt><dd>30</dd></div><div><dt data-i18n="rfQ2">Semanas medidas</dt><dd>8</dd></div><div><dt data-i18n="rfQ3">Páginas máx. por sitio</dt><dd>3</dd></div><div><dt data-i18n="rfQ4">Pruebas pytest</dt><dd>58</dd></div></dl>
         <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-          <li>Python</li><li>Playwright</li><li>axe-core</li><li>Lighthouse</li><li>pytest</li><li>GitHub Actions</li><li>Vercel</li>
+          <li data-ic="python">Python</li><li>Playwright</li><li>axe-core</li><li data-ic="lighthouse">Lighthouse</li><li data-ic="pytest">pytest</li><li data-ic="githubactions">GitHub Actions</li><li data-ic="vercel">Vercel</li>
         </ul>
         <div class="route-links">
           <a class="ja-btn ja-btn--primary" href="/radar/" data-lang-link data-i18n="demoQ">Ver el radar</a>
@@ -152,7 +152,7 @@
           <dl class="facts route-facts"><div><dt data-i18n="tUnit">Unitarias</dt><dd>17</dd></div><div><dt data-i18n="tDb">Seguridad de la base</dt><dd>42</dd></div><div><dt data-i18n="tApi">API HTTP real</dt><dd>10</dd></div><div><dt data-i18n="tE2e">De punta a punta</dt><dd>9</dd></div></dl>
           <p class="axe-ok"><span class="status-dot" aria-hidden="true"></span><span data-i18n="tAxe0">0 incumplimientos axe (WCAG 2.2 AA)</span></p>
           <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-            <li>Next.js</li><li>TypeScript</li><li>Supabase · Postgres · RLS</li><li>Tailwind CSS</li><li>Zod</li><li>Vitest</li><li>Playwright + axe</li><li>GitHub Actions</li><li>Vercel</li>
+            <li data-ic="nextdotjs">Next.js</li><li data-ic="typescript">TypeScript</li><li data-ic="supabase">Supabase · Postgres · RLS</li><li data-ic="tailwindcss">Tailwind CSS</li><li data-ic="zod">Zod</li><li data-ic="vitest">Vitest</li><li>Playwright + axe</li><li data-ic="githubactions">GitHub Actions</li><li data-ic="vercel">Vercel</li>
           </ul>
           <div class="route-links">
             <a class="ja-btn ja-btn--primary" href="https://catalogo-whatsapp-sandy.vercel.app/" data-i18n="demoX">Abrir MiTiendaW</a>
@@ -166,9 +166,9 @@
         <p class="ja-label route-kicker"><span class="ja-bullet bullet-ia" aria-hidden="true">IA</span> <span data-i18n="kickerIA">Línea IA · Agente con LLM</span></p>
         <h3 id="r-ia">Lucas AI · WhatsApp Finance</h3>
         <p data-i18n="sumIA">Un bot de WhatsApp para registrar gastos e ingresos escribiendo como a un amigo: «pagué 45 lucas de taxi». Entiende montos colombianos, notas de voz y fotos de recibos, lleva presupuestos por categoría, responde dudas de finanzas citando la fuente y arma un panel web con gráficas.</p>
-        <dl class="facts route-facts"><div><dt data-i18n="rfI1">Categoría acertada (reglas + LLM)</dt><dd>90 %</dd></div><div><dt data-i18n="rfI2">Solo reglas</dt><dd>55 %</dd></div><div><dt data-i18n="rfI3">Herramientas MCP</dt><dd>6</dd></div><div><dt data-i18n="rfI4">Pruebas pytest</dt><dd>81</dd></div></dl>
+        <dl class="facts route-facts"><div><dt data-i18n="rfI1">Categoría acertada (reglas + LLM)</dt><dd>90 %</dd></div><div><dt data-i18n="rfI2">Búsqueda RAG acertada (hit@1)</dt><dd>93 %</dd></div><div><dt data-i18n="rfI3">Herramientas MCP</dt><dd>6</dd></div><div><dt data-i18n="rfI4">Pruebas pytest</dt><dd>81</dd></div></dl>
         <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-          <li>FastAPI</li><li>LangGraph</li><li>RAG · pgvector</li><li>Supabase</li><li>Whisper · Gemini</li><li>MCP</li><li>n8n</li><li>pytest</li><li>Docker</li>
+          <li data-ic="fastapi">FastAPI</li><li data-ic="langchain">LangGraph</li><li data-ic="postgresql">RAG · pgvector</li><li data-ic="supabase">Supabase</li><li data-ic="googlegemini">Whisper · Gemini</li><li>MCP</li><li data-ic="n8n">n8n</li><li data-ic="pytest">pytest</li><li data-ic="docker">Docker</li>
         </ul>
         <div class="route-links">
           <a class="ja-btn ja-btn--primary btn-ia" href="https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance" data-i18n="repoIA">Ver el código y la demo</a>
@@ -188,7 +188,7 @@
         <p data-i18n="sumB">Algunos hospitales públicos publican en datos.gov.co cuántos días espera un paciente por una cita, cada uno con columnas, periodos y formatos distintos. Un ETL en pandas los descarga, limpia y unifica (junto con el archivo Clicsalud 2016–2021) y una API REST los sirve.</p>
         <dl class="facts route-facts"><div><dt data-i18n="rfB1">Fuentes unificadas</dt><dd>7</dd></div><div><dt data-i18n="rfB2">IPS en el histórico</dt><dd>≈5.400</dd></div><div><dt data-i18n="rfB3">Endpoints</dt><dd>9</dd></div><div><dt data-i18n="rfB4">Pruebas pytest</dt><dd>49</dd></div></dl>
         <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-          <li>FastAPI</li><li>PostgreSQL · Supabase</li><li>pandas</li><li>Docker</li><li>pytest</li><li>GitHub Actions</li><li>Render</li>
+          <li data-ic="fastapi">FastAPI</li><li data-ic="postgresql">PostgreSQL · Supabase</li><li data-ic="pandas">pandas</li><li data-ic="docker">Docker</li><li data-ic="pytest">pytest</li><li data-ic="githubactions">GitHub Actions</li><li data-ic="render">Render</li>
         </ul>
         <p class="ja-card__meta" data-i18n="noteB">Plan gratis: la primera petición puede tardar hasta un minuto mientras la API despierta.</p>
         <div class="route-links">
@@ -205,7 +205,7 @@
         <p data-i18n="sumD">Un dashboard que consume la API y muestra cuántos días espera un paciente por una cita médica, según lo que publica cada hospital: turnero, relojes, una silla por cada día de espera y gráficos explorables, sin sacar conclusiones que los datos no sostienen.</p>
         <dl class="facts route-facts"><div><dt data-i18n="rfD1">Hallazgos en vivo</dt><dd>4</dd></div><div><dt data-i18n="rfD2">EPS comparadas</dt><dd>3</dd></div><div><dt data-i18n="rfD3">Datos desde</dt><dd>2016</dd></div><div><dt data-i18n="rfD4">Pruebas (Vitest + pytest)</dt><dd>76</dd></div></dl>
         <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-          <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Vitest</li><li>Vercel</li>
+          <li data-ic="react">React</li><li data-ic="vite">Vite</li><li data-ic="tailwindcss">Tailwind CSS</li><li data-ic="vitest">Vitest</li><li data-ic="vercel">Vercel</li>
         </ul>
         <div class="route-links">
           <a class="ja-btn ja-btn--primary" href="/sala/" data-lang-link data-i18n="demoD">Entrar a la sala</a>
@@ -268,7 +268,7 @@
           </dl>
           <p class="game-note" data-i18n="noteF">El municipio usa las coordenadas del DANE (DIVIPOLA) y un mapa SVG hecho a mano. Los dichos citan la publicación de donde salen.</p>
           <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-            <li>TypeScript</li><li>Vite</li><li>SVG</li><li>Vitest</li><li>Playwright + axe</li><li>GitHub Actions</li><li>Vercel</li>
+            <li data-ic="typescript">TypeScript</li><li data-ic="vite">Vite</li><li data-ic="svg">SVG</li><li data-ic="vitest">Vitest</li><li>Playwright + axe</li><li data-ic="githubactions">GitHub Actions</li><li data-ic="vercel">Vercel</li>
           </ul>
           <div class="route-links">
             <a class="ja-btn ja-btn--primary btn-f" href="https://atinele.vercel.app/" data-i18n="playF">Jugar Atínele</a>
@@ -300,7 +300,7 @@
           </dl>
           <p class="game-note" data-i18n="noteG">La lógica del juego es pura y determinista (semillas, física a 60 Hz) y está separada del dibujo: así dos jugadores en versus generan el mismo mapa. Todos los gráficos se dibujan con código. Sin servidor autoritativo: es para jugar con amigos, no para un ranking competitivo.</p>
           <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-            <li>TypeScript</li><li>Phaser 4</li><li>Supabase · Auth · Realtime</li><li>Vitest + fast-check</li><li>Playwright</li><li>Vercel</li>
+            <li data-ic="typescript">TypeScript</li><li>Phaser 4</li><li data-ic="supabase">Supabase · Auth · Realtime</li><li data-ic="vitest">Vitest + fast-check</li><li>Playwright</li><li data-ic="vercel">Vercel</li>
           </ul>
           <div class="route-links">
             <a class="ja-btn ja-btn--primary btn-g" href="https://mina-sin-fondo.vercel.app/" data-i18n="playG">Jugar La mina sin fondo</a>
@@ -341,7 +341,7 @@
           </dl>
           <p class="game-note" data-i18n="noteT">Todavía está en desarrollo, así que puede cambiar o fallar. El anfitrión simula la física (Rapier en WASM, paso fijo a 60 Hz) y el servidor solo reenvía mensajes; los invitados no descargan la física. En las pruebas, 4 navegadores quedan sincronizados a menos de 0,5 m. Arte y sonido generados por código. Los 72 FPS son el tope de la pantalla de prueba (RTX 3050).</p>
           <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
-            <li>TypeScript</li><li>Three.js</li><li>Rapier 3D · WASM</li><li>Node + ws</li><li>pnpm workspaces</li><li>Vitest</li><li>Playwright</li><li>GitHub Actions</li>
+            <li data-ic="typescript">TypeScript</li><li data-ic="threedotjs">Three.js</li><li data-ic="webassembly">Rapier 3D · WASM</li><li data-ic="nodedotjs">Node + ws</li><li data-ic="pnpm">pnpm workspaces</li><li data-ic="vitest">Vitest</li><li>Playwright</li><li data-ic="githubactions">GitHub Actions</li>
           </ul>
           <div class="route-links">
             <a class="ja-btn ja-btn--primary btn-t" href="https://trailmates-beta.vercel.app/" data-i18n="playT">Probar la beta</a>

@@ -596,3 +596,34 @@ html { scroll-padding-top: var(--space-4); }
 .bullet-ia { background: var(--route-ia); color: var(--on-route-ia); letter-spacing: 0.02em; }
 .btn-ia { background: var(--route-ia); color: var(--on-route-ia); }
 .btn-ia:hover { background: var(--route-ia); color: var(--on-route-ia); box-shadow: 3px 3px 0 var(--color-fg); }
+
+/* v8 · iconos de tecnologías (Simple Icons, CC0) */
+.stack li{display:inline-flex;align-items:center;gap:.35em}
+.stack li::before{content:"";flex:none;width:.4em;height:.4em;border-radius:50%;background:currentColor;opacity:.55}
+.stack li[data-ic]::before{width:1em;height:1em;border-radius:0;opacity:.85;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+.stack li[data-ic="docker"]{--ic:url(iconos/docker.svg)}
+.stack li[data-ic="fastapi"]{--ic:url(iconos/fastapi.svg)}
+.stack li[data-ic="githubactions"]{--ic:url(iconos/githubactions.svg)}
+.stack li[data-ic="googlegemini"]{--ic:url(iconos/googlegemini.svg)}
+.stack li[data-ic="langchain"]{--ic:url(iconos/langchain.svg)}
+.stack li[data-ic="lighthouse"]{--ic:url(iconos/lighthouse.svg)}
+.stack li[data-ic="n8n"]{--ic:url(iconos/n8n.svg)}
+.stack li[data-ic="nextdotjs"]{--ic:url(iconos/nextdotjs.svg)}
+.stack li[data-ic="nodedotjs"]{--ic:url(iconos/nodedotjs.svg)}
+.stack li[data-ic="pandas"]{--ic:url(iconos/pandas.svg)}
+.stack li[data-ic="pnpm"]{--ic:url(iconos/pnpm.svg)}
+.stack li[data-ic="postgresql"]{--ic:url(iconos/postgresql.svg)}
+.stack li[data-ic="pytest"]{--ic:url(iconos/pytest.svg)}
+.stack li[data-ic="python"]{--ic:url(iconos/python.svg)}
+.stack li[data-ic="react"]{--ic:url(iconos/react.svg)}
+.stack li[data-ic="render"]{--ic:url(iconos/render.svg)}
+.stack li[data-ic="supabase"]{--ic:url(iconos/supabase.svg)}
+.stack li[data-ic="svg"]{--ic:url(iconos/svg.svg)}
+.stack li[data-ic="tailwindcss"]{--ic:url(iconos/tailwindcss.svg)}
+.stack li[data-ic="threedotjs"]{--ic:url(iconos/threedotjs.svg)}
+.stack li[data-ic="typescript"]{--ic:url(iconos/typescript.svg)}
+.stack li[data-ic="vercel"]{--ic:url(iconos/vercel.svg)}
+.stack li[data-ic="vite"]{--ic:url(iconos/vite.svg)}
+.stack li[data-ic="vitest"]{--ic:url(iconos/vitest.svg)}
+.stack li[data-ic="webassembly"]{--ic:url(iconos/webassembly.svg)}
+.stack li[data-ic="zod"]{--ic:url(iconos/zod.svg)}

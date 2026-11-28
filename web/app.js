@@ -116,7 +116,7 @@ const EN = {
   kickerIA: "Line AI · LLM agent",
   sumIA: "A WhatsApp bot to log expenses and income by texting it like a friend: \u201cpagué 45 lucas de taxi\u201d. It understands Colombian amounts, voice notes and receipt photos, tracks per-category budgets, answers finance questions citing its source and builds a web dashboard with charts.",
   rfI1: "Category accuracy (rules + LLM)",
-  rfI2: "Rules only",
+  rfI2: "RAG search accuracy (hit@1)",
   rfI3: "MCP tools",
   rfI4: "pytest tests",
   repoIA: "See the code and demo",
