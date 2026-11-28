@@ -16,7 +16,7 @@
   .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
   .lnk{min-height:44px;padding:0 18px;border-radius:6px;background:var(--a);color:#121417;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:8px}
   .resume{min-height:44px;padding:0 16px;border-radius:6px;border:2px solid #6B7078;background:transparent;color:#F2F2F2;font-weight:700;cursor:pointer;font:inherit;font-weight:700}
-  .hint{font-family:'Atkinson Hyperlegible Mono',monospace;font-size:12px;color:#8A9098}
+  .chip.stat{font-size:13px;padding:6px 10px}.chip.stat b{font-family:Overpass,sans-serif;font-weight:900;font-size:15px;margin-right:2px}.hint{font-family:'Atkinson Hyperlegible Mono',monospace;font-size:12px;color:#8A9098}
   .lnk:focus-visible,.resume:focus-visible{outline:3px solid #fff;outline-offset:3px}`;
 
   class OficinaTren {
@@ -57,10 +57,10 @@
     }
     panel() {
       const a = this.active;
-      const cur = a ? INFO[a] : { accent: '#F2F2F2', title: 'Un tren, tres estaciones', blurb: 'Cada línea es un área del sistema. Voy en el tren y bajo en cada estación a dejar mi trabajo.', techs: [] };
+      const cur = a ? INFO[a] : { accent: '#3FBF5A', title: 'Ingeniero de Sistemas en formación', blurb: 'Último semestre en la Pontificia Universidad Javeriana. En cada estación dejo lo que construyo: 6 proyectos y 3 juegos publicados, con su código abierto en GitHub.', techs: [], stats: [['6', 'proyectos', '#F2F2F2'], ['3', 'juegos', '#F2F2F2'], ['FS', 'Full-stack', '#6E9CF5'], ['D', 'Datos e IA', '#F2B705'], ['Q', 'QA', '#F06AAE']] };
       return '<div class="panel" aria-live="polite" style="--a:' + cur.accent + '"><p class="ph">' + cur.title + '</p><p>' + cur.blurb + '</p>' +
-        '<div class="chips">' + cur.techs.map((t) => '<span class="chip">' + t + '</span>').join('') + '</div>' +
-        '<div class="actions">' + (a ? '<a class="lnk" href="' + this.opts.projectsHref + '">Ver los proyectos de esta línea <span aria-hidden="true">→</span></a><button type="button" class="resume" data-resume>Seguir el recorrido</button>' : '<span class="hint">Haz clic en un cuarto para ver qué hago ahí</span>') + '</div></div>';
+        '<div class="chips">' + (cur.stats ? cur.stats.map((t) => '<span class="chip stat" style="border-bottom-color:' + t[2] + '"><b style="color:' + t[2] + '">' + t[0] + '</b> ' + t[1] + '</span>').join('') : cur.techs.map((t) => '<span class="chip">' + t + '</span>').join('')) + '</div>' +
+        '<div class="actions">' + (a ? '<a class="lnk" href="' + this.opts.projectsHref + '">Ver los proyectos de esta línea <span aria-hidden="true">→</span></a><button type="button" class="resume" data-resume>Seguir el recorrido</button>' : '<span class="hint">Toca un cuarto para ver qué hago en cada línea</span>') + '</div></div>';
     }
     render() {
       const V = VARIANTS[this.variant], v = this.vals();

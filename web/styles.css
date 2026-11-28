@@ -728,3 +728,11 @@ html { scroll-padding-top: var(--space-4); }
 .ml-sub { margin: 8px 0 0; font-size: 16px; line-height: 1.45; color: #D5D8DC; }
 .ml-head > .ml-sub { width: 100%; order: 3; }
 @media (max-width: 899px) { .ml-sub { font-size: 15px; } }
+
+/* v12 · botón de modo claro / oscuro */
+.top-actions { display: flex; gap: var(--space-2); justify-self: end; }
+.theme-btn { display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+.theme-btn .ic-moon { display: none; }
+:root[data-theme="light"] .theme-btn .ic-sun { display: none; }
+:root[data-theme="light"] .theme-btn .ic-moon { display: block; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .theme-btn .ic-sun { display: none; } :root:not([data-theme="dark"]) .theme-btn .ic-moon { display: block; } }

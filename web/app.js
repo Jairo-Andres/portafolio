@@ -17,6 +17,8 @@ const EN = {
   available: "Available for a first junior role",
   ctaRoutes: "See the projects",
   mapTitle: "Line map",
+  themeToLight: "Switch to light mode",
+  themeToDark: "Switch to dark mode",
   mlTitle: "One technology, several lines",
   mlLegend: "Interchange: the same technology serves more than one line",
   mlTeam: "A product",
@@ -417,4 +419,29 @@ document.querySelectorAll("[data-carousel]").forEach((root) => {
   web.forEach((b) => b.addEventListener("click", () => pick("data-sel", "data-pick", web, b.getAttribute("data-pick"))));
   mov.forEach((b) => b.addEventListener("click", () => pick("data-selm", "data-pickm", mov, b.getAttribute("data-pickm"))));
   if (window.IntersectionObserver) new IntersectionObserver((es) => sec.classList.toggle("is-paused", !es[0].isIntersecting)).observe(sec);
+})();
+
+// Botón de modo claro / oscuro (se recuerda en este navegador)
+(() => {
+  const btn = document.getElementById("theme-toggle");
+  if (!btn) return;
+  const root = document.documentElement;
+  const mq = window.matchMedia("(prefers-color-scheme: dark)");
+  const current = () => root.getAttribute("data-theme") || (mq.matches ? "dark" : "light");
+  const label = () => {
+    const en = root.lang === "en";
+    const toLight = current() === "dark";
+    btn.setAttribute("aria-label", toLight ? (en ? "Switch to light mode" : "Cambiar a modo claro") : (en ? "Switch to dark mode" : "Cambiar a modo oscuro"));
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", toLight ? "#1A1D21" : "#FAFAF7");
+  };
+  btn.addEventListener("click", () => {
+    const next = current() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("tema", next); } catch (e) {}
+    label();
+  });
+  mq.addEventListener && mq.addEventListener("change", label);
+  new MutationObserver(label).observe(root, { attributes: true, attributeFilter: ["lang"] });
+  label();
 })();

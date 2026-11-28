@@ -6,6 +6,7 @@
   <title>Jairo Sierra · Backend, Datos y QA</title>
   <meta name="description" content="Portafolio de Jairo Andrés Sierra: una API de datos abiertos, un dashboard de oportunidad de citas y una auditoría semanal de accesibilidad de portales públicos de Colombia. Backend, data and QA portfolio.">
   <meta name="theme-color" content="#1A1D21">
+  <script>try{var t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jairo Sierra">
@@ -34,7 +35,10 @@
       <img class="brand-mark" src="favicon.svg" alt="" width="40" height="40">
       <span class="brand-name">Jairo Sierra</span>
     </a>
-    <button class="lang" type="button" id="lang-toggle" lang="en" aria-label="Read in English">EN</button>
+    <div class="top-actions">
+      <button class="lang theme-btn" type="button" id="theme-toggle" aria-label="Cambiar a modo claro"><svg class="ic-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="ic-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+      <button class="lang" type="button" id="lang-toggle" lang="en" aria-label="Read in English">EN</button>
+    </div>
     <nav class="tabs" aria-label="Secciones" data-i18n-aria="navLabel">
       <ul>
         <li><a href="#contenido" data-nav="inicio" aria-current="page" data-i18n="tabHome">Inicio</a></li>
