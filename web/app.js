@@ -10,13 +10,17 @@ const EN = {
   tabGames: "Games",
   tabSala: "Waiting room",
   eyebrow: "Systems Engineering · Pontificia Universidad Javeriana · Bogotá",
-  heroTitle: 'Three lines, one system: <span class="hl-b">backend</span>, <span class="hl-d">data</span> and <span class="hl-q">QA</span>.',
+  heroTitle: 'Three lines, one system: <span class="hl-b">full-stack</span>, <span class="hl-d">data &amp; AI</span> and <span class="hl-q">QA</span>.',
   lead: "I'm Jairo Andrés Sierra, a final-semester Systems Engineering student. I'm looking for my first junior role as a Full-Stack developer, QA Automation engineer or Data Analyst.",
   lead2: "I'm passionate about all three because they complement each other. Building a complete product, from the database and the API to what users see on screen, is only half the job: you have to test it to know it works well, and analyze the data to understand how it's used and what can be improved. To me, building, testing and analyzing are parts of one cycle, and that's the kind of engineer I want to be.",
   lead3: "Below are the projects where I put it into practice. For each one I explain what it's about and which technologies I used. Scroll to explore them!",
   available: "Available for a first junior role",
   ctaRoutes: "See the projects",
   mapTitle: "Line map",
+  mlTitle: "One technology, several lines",
+  mlLegend: "Interchange: the same technology serves more than one line",
+  mlTeam: "Your team",
+  mlJunior: "first junior role",
   lineB: "Line B, Backend",
   lineD: "Line D, Data",
   lineQ: "Line Q, QA",
@@ -398,3 +402,18 @@ document.querySelectorAll("[data-carousel]").forEach((root) => {
   addEventListener("resize", update);
   update();
 });
+
+// Mapa de líneas «Una tecnología, varias líneas»: filtros, escala del tablero y pausa fuera de pantalla
+(() => {
+  const sec = document.querySelector(".mapa-lineas");
+  if (!sec) return;
+  const frame = sec.querySelector(".ml-frame");
+  const fit = () => { if (frame && frame.clientWidth) frame.style.setProperty("--k", String(frame.clientWidth / 1440)); };
+  fit();
+  if (window.ResizeObserver && frame) new ResizeObserver(fit).observe(frame);
+  const pick = (attr, sel, btns, val) => { sec.setAttribute(attr, val); btns.forEach((b) => b.setAttribute("aria-pressed", String(b.getAttribute(sel) === val))); };
+  const web = sec.querySelectorAll("[data-pick]"), mov = sec.querySelectorAll("[data-pickm]");
+  web.forEach((b) => b.addEventListener("click", () => pick("data-sel", "data-pick", web, b.getAttribute("data-pick"))));
+  mov.forEach((b) => b.addEventListener("click", () => pick("data-selm", "data-pickm", mov, b.getAttribute("data-pickm"))));
+  if (window.IntersectionObserver) new IntersectionObserver((es) => sec.classList.toggle("is-paused", !es[0].isIntersecting)).observe(sec);
+})();
