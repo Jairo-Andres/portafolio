@@ -627,3 +627,15 @@ html { scroll-padding-top: var(--space-4); }
 .stack li[data-ic="vitest"]{--ic:url(iconos/vitest.svg)}
 .stack li[data-ic="webassembly"]{--ic:url(iconos/webassembly.svg)}
 .stack li[data-ic="zod"]{--ic:url(iconos/zod.svg)}
+
+/* v9 · Línea W3 (Bitajón Stellar) */
+:root { --route-w3: #1D4E9E; --on-route-w3: #FFFFFF; --ink-w3: #1D4E9E; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --route-w3: #4A86E0; --on-route-w3: #121417; --ink-w3: #8DB4F5; } }
+:root[data-theme="dark"] { --route-w3: #4A86E0; --on-route-w3: #121417; --ink-w3: #8DB4F5; }
+.route--w3 { --c: var(--route-w3); --ink: var(--ink-w3); }
+.bullet-w3 { background: var(--route-w3); color: var(--on-route-w3); letter-spacing: 0.02em; }
+.btn-w3 { background: var(--route-w3); color: var(--on-route-w3); }
+.btn-w3:hover { background: var(--route-w3); color: var(--on-route-w3); box-shadow: 3px 3px 0 var(--color-fg); }
+.stack li[data-ic="stellar"]{--ic:url(iconos/stellar.svg)}
+.stack li[data-ic="rust"]{--ic:url(iconos/rust.svg)}
+.stack li[data-ic="reactquery"]{--ic:url(iconos/reactquery.svg)}
