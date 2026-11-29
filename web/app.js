@@ -48,7 +48,7 @@ const EN = {
   rfQA1: "UI tests", rfQA2: "API requests", rfQA3: "API assertions", rfQA4: "Documented bugs",
   altQA: "Console summary of the QA Automation Portfolio tests",
   kickerCB: "Line H · Second International Hackathon",
-  sumCB: "Web store for coffee and cocoa from producer communities, with a cart, payments and batch traceability on the Solana blockchain. Built by a six-person team at the Second International Hackathon; I was part of the IT management team.",
+  sumCB: "Web store for coffee and cocoa from producer communities, with a cart, payments and batch traceability on the Solana blockchain. Built by a nine-person team at the Second International Hackathon; I was part of the IT management team.",
   rfCB1: "Team members", rfCB2: "Blockchain",
   altCB: "ChocoByte coffee and cocoa products",
   kickerTT: "Line H · First hackathon",
