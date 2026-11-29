@@ -783,3 +783,12 @@ html { scroll-padding-top: var(--space-4); }
 .bullet-m { background: var(--route-m); color: var(--on-route-m); }
 .btn-m { background: var(--route-m); color: var(--on-route-m); }
 .btn-m:hover { background: var(--route-m); color: var(--on-route-m); box-shadow: 3px 3px 0 var(--color-fg); }
+
+/* v17 · Línea H (hackatones) */
+:root { --route-h: #B8460B; --on-route-h: #FFFFFF; --ink-h: #9A3A08; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --route-h: #FF9150; --on-route-h: #121417; --ink-h: #FFB487; } }
+:root[data-theme="dark"] { --route-h: #FF9150; --on-route-h: #121417; --ink-h: #FFB487; }
+.route--h { --c: var(--route-h); --ink: var(--ink-h); }
+.bullet-h { background: var(--route-h); color: var(--on-route-h); }
+.btn-h { background: var(--route-h); color: var(--on-route-h); }
+.btn-h:hover { background: var(--route-h); color: var(--on-route-h); box-shadow: 3px 3px 0 var(--color-fg); }

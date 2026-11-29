@@ -96,14 +96,14 @@
       <header class="routes-head">
         <p class="ja-label section-kicker"><span class="nav-dots" aria-hidden="true"><i class="d-b"></i><i class="d-d"></i><i class="d-q"></i></span> <span data-i18n="routesKicker">Las rutas · Backend, Datos y QA</span></p>
         <h2 id="routes-title" class="ja-display" data-i18n="routesTitle">Proyectos</h2>
-        <p class="section-lead" data-i18n="routesLead">Siete proyectos: cada uno tiene su repositorio y sus pruebas, y se abre desde aquí.</p>
+        <p class="section-lead" data-i18n="routesLead">Diez proyectos: cada uno tiene su repositorio y sus pruebas, y se abre desde aquí.</p>
       </header>
 
       <div class="carrusel" data-carousel>
       <div class="car-controles">
         <div class="car-indicador" aria-hidden="true">
           <span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span>
-          <span data-count><b data-pos>1 / 7</b> <span class="car-etq" data-i18n="carLabelP">proyectos</span></span>
+          <span data-count><b data-pos>1 / 10</b> <span class="car-etq" data-i18n="carLabelP">proyectos</span></span>
         </div>
         <div class="car-botones">
           <button type="button" class="car-btn car-btn--prev" data-prev aria-label="Proyecto anterior" data-i18n-aria="carPrevP">‹</button>
@@ -140,6 +140,21 @@
           <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/radar-gov-co" data-i18n="repo">Código en GitHub</a>
         </div>
       </article>
+      <article class="route route--q ja-card ja-card--raised" aria-labelledby="r-qa">
+        <span class="route-letter" aria-hidden="true">Q</span>
+        <figure class="route-shot"><img src="capturas/proyecto-qa-automation.webp" alt="Resumen en consola de las pruebas del QA Automation Portfolio" data-i18n-alt="altQA" width="800" height="450" loading="lazy" decoding="async"></figure>
+        <p class="ja-label route-kicker"><span class="ja-bullet bullet-q" aria-hidden="true">Q</span> <span data-i18n="kickerQA">Línea Q · Pruebas de UI y API</span></p>
+        <h3 id="r-qa">QA Automation Portfolio</h3>
+        <p data-i18n="sumQA">Pruebas automáticas de una tienda en línea de demostración y de una API de reservas de hotel. Las de interfaz usan Playwright con Page Object Model; las de API cubren autenticación, un flujo CRUD encadenado, validación de esquema y casos negativos. Todo corre en GitHub Actions en cada push y deja reportes HTML. Durante las pruebas encontré y documenté 3 bugs en la API.</p>
+        <dl class="facts route-facts"><div><dt data-i18n="rfQA1">Pruebas de UI</dt><dd>15</dd></div><div><dt data-i18n="rfQA2">Peticiones de API</dt><dd>16</dd></div><div><dt data-i18n="rfQA3">Aserciones de API</dt><dd>28</dd></div><div><dt data-i18n="rfQA4">Bugs documentados</dt><dd>3</dd></div></dl>
+        <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
+          <li data-ic="python">Python</li><li>Playwright · POM</li><li data-ic="pytest">pytest</li><li>Postman · Newman</li><li>JSON Schema</li><li data-ic="githubactions">GitHub Actions</li>
+        </ul>
+        <div class="route-links">
+          <a class="ja-btn ja-btn--primary" href="https://github.com/Jairo-Andres/qa-automation-portfolio" data-i18n="repo">Código en GitHub</a>
+        </div>
+      </article>
+      
       <article class="route route--x ja-card ja-card--raised" aria-labelledby="r-x">
         <span class="route-letter" aria-hidden="true">BQ</span>
         <figure class="route-shot"><img src="capturas/proyecto-mitiendaw.webp" alt="Captura de MiTiendaW: tienda de ejemplo Manos de Barro con su catálogo de productos" data-i18n-alt="altX" width="800" height="450" loading="lazy" decoding="async"></figure>
@@ -227,6 +242,35 @@
           <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/sala-de-espera" data-i18n="repo">Código en GitHub</a>
         </div>
       </article>
+      <article class="route route--h ja-card ja-card--raised" aria-labelledby="r-cb">
+        <span class="route-letter" aria-hidden="true">H</span>
+        <figure class="route-shot"><img src="capturas/proyecto-chocobyte.webp" alt="Productos de café y cacao de ChocoByte" data-i18n-alt="altCB" width="800" height="450" loading="lazy" decoding="async"></figure>
+        <p class="ja-label route-kicker"><span class="ja-bullet bullet-h" aria-hidden="true">H</span> <span data-i18n="kickerCB">Línea H · Segunda Hackatón Internacional</span></p>
+        <h3 id="r-cb">ChocoByte</h3>
+        <p data-i18n="sumCB">Tienda web para productos de café y cacao de comunidades productoras, con carrito, pago y trazabilidad de los lotes en la blockchain de Solana. Proyecto de un equipo de nueve personas en la Segunda Hackatón Internacional; yo estuve en el componente de gerencia TI.</p>
+        <dl class="facts route-facts"><div><dt data-i18n="rfCB1">Integrantes</dt><dd>9</dd></div><div><dt data-i18n="rfCB2">Blockchain</dt><dd>Solana</dd></div></dl>
+        <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
+          <li>Angular</li><li data-ic="nodedotjs">Node.js · Express</li><li>Firebase</li><li>Solana · Anchor</li><li data-ic="typescript">TypeScript</li>
+        </ul>
+        <div class="route-links">
+          <a class="ja-btn ja-btn--primary btn-h" href="https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte" data-i18n="repo">Código en GitHub</a>
+        </div>
+      </article>
+      <article class="route route--h ja-card ja-card--raised" aria-labelledby="r-tt">
+        <span class="route-letter" aria-hidden="true">H</span>
+        <figure class="route-shot"><img src="capturas/proyecto-teachtravel.webp" alt="Logo de TuristicApp sobre un collage de destinos" data-i18n-alt="altTT" width="800" height="450" loading="lazy" decoding="async"></figure>
+        <p class="ja-label route-kicker"><span class="ja-bullet bullet-h" aria-hidden="true">H</span> <span data-i18n="kickerTT">Línea H · Primera hackatón</span></p>
+        <h3 id="r-tt">TuristicApp</h3>
+        <p data-i18n="sumTT">App Android de turismo: los visitantes buscan lugares, los ven en un mapa y leen reseñas, y los propietarios publican y editan sus sitios. Usa Firebase para cuentas, datos e imágenes. Proyecto de mi primera hackatón.</p>
+        <dl class="facts route-facts"><div><dt data-i18n="rfTT1">Plataforma</dt><dd>Android</dd></div><div><dt data-i18n="rfTT2">Mapas</dt><dd>Google Maps</dd></div></dl>
+        <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
+          <li>Kotlin</li><li>Android SDK</li><li>Google Maps</li><li>Firebase · Firestore</li>
+        </ul>
+        <div class="route-links">
+          <a class="ja-btn ja-btn--primary btn-h" href="https://github.com/Jairo-Andres/Entrega02_Hackaton" data-i18n="repo">Código en GitHub</a>
+        </div>
+      </article>
+      
       </div>
       </div>
     </section>
