@@ -38,6 +38,7 @@ const EN = {
   sumM: "Voice-based medical appointments with AI: patients talk to an Android app, the backend transcribes the audio, understands what they want (book, cancel or reschedule) and books the appointment against simulated clinic schedules using the HL7 FHIR R4 standard. It includes a web portal to manage patients, appointments and audit logs. Capstone project by a team of four at Pontificia Universidad Javeriana.",
   rfM1: "System services", rfM2: "Health standard", rfM3: "Team members", rfM4: "Recognition", rfM4v: "Honorable Mention",
   repoM: "See the repositories",
+  verTodos: "See all",
   kickerPA: "Line B · .NET API",
   sumPA: "REST API and web views to manage people, studies, professions and phone numbers, with CRUD operations on SQL Server through Entity Framework Core. Documented with Swagger and runs on Docker. Software Architecture lab.",
   rfPA1: "Entities", rfPA2: "Framework",
@@ -423,12 +424,19 @@ botonContador.addEventListener("click", async () => {
 // tarjeta al llegar al final, porque en escritorio el scroll no cae en un múltiplo exacto.
 document.querySelectorAll("[data-carousel]").forEach((root) => {
   const track = root.querySelector("[data-track]");
-  const cards = [...track.children];
-  const dots = root.querySelectorAll("[data-dot]");
+  const all = [...track.children];
+  let cards = all;
+  const dotsBox = root.querySelector("[data-dots]");
+  let dots = root.querySelectorAll("[data-dot]");
   const pos = root.querySelector("[data-pos]");
   const prev = root.querySelector("[data-prev]");
   const next = root.querySelector("[data-next]");
   const step = () => cards[0].offsetWidth + (parseFloat(getComputedStyle(track).columnGap) || 0);
+  const buildDots = () => {
+    if (!dotsBox) return;
+    dotsBox.replaceChildren(...cards.map(() => { const d = document.createElement("span"); d.setAttribute("data-dot", ""); return d; }));
+    dots = dotsBox.querySelectorAll("[data-dot]");
+  };
   const update = () => {
     const max = track.scrollWidth - track.clientWidth;
     const alFinal = track.scrollLeft >= max - 4;
@@ -443,8 +451,39 @@ document.querySelectorAll("[data-carousel]").forEach((root) => {
   next.addEventListener("click", () => mover(1));
   track.addEventListener("scroll", update, { passive: true });
   addEventListener("resize", update);
+  root.filtrar = (linea) => {
+    all.forEach((c) => { c.hidden = !!linea && !(c.dataset.lineas || "").split(" ").includes(linea); });
+    cards = all.filter((c) => !c.hidden);
+    track.scrollLeft = 0;
+    buildDots();
+    update();
+  };
+  buildDots();
   update();
 });
+
+// «Ver los proyectos de esta línea» (mapa y hero): filtra el carrusel de Proyectos
+(() => {
+  const car = document.querySelector("#rutas [data-carousel]");
+  const bar = document.querySelector("[data-filtro]");
+  if (!car || !bar || !car.filtrar) return;
+  const txt = bar.querySelector("[data-filtro-txt]");
+  const NOMBRES = { F: ["Full-stack", "Full-stack"], D: ["Datos e IA", "Data & AI"], Q: ["QA", "QA"] };
+  let actual = null;
+  const pintar = () => {
+    bar.hidden = !actual;
+    if (!actual) return;
+    const en = document.documentElement.lang === "en";
+    txt.textContent = (en ? "Showing projects on the line: " : "Mostrando proyectos de la línea: ") + NOMBRES[actual][en ? 1 : 0];
+  };
+  const filtrar = (l) => { actual = l; car.filtrar(l); pintar(); };
+  document.addEventListener("click", (e) => {
+    const a = e.composedPath().find((n) => n.getAttribute && n.hasAttribute("data-ver-linea"));
+    if (a) filtrar(a.getAttribute("data-ver-linea"));
+  });
+  bar.querySelector("[data-filtro-todos]").addEventListener("click", () => filtrar(null));
+  new MutationObserver(pintar).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+})();
 
 // Mapa de líneas «Una tecnología, varias líneas»: filtros, escala del tablero y pausa fuera de pantalla
 (() => {

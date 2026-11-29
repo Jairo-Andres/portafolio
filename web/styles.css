@@ -734,8 +734,8 @@ html { scroll-padding-top: var(--space-4); }
 :root[data-theme="light"] .ml-panel, :root[data-theme="light"] .ml-chip { box-shadow: 0 0 0 1px #E2DED4; }
 @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .ml-panel, :root:not([data-theme="dark"]) .ml-chip { box-shadow: 0 0 0 1px #E2DED4; } }
 /* Panel del hero (Shadow DOM) en modo claro */
-:root[data-theme="light"] .hero-tren { --ot-surface: #FFFFFF; --ot-fg: #121417; --ot-muted: #3F444B; --ot-chip: #F2F0EA; --ot-hint: #5A5F66; --ot-border: #6B7078; --ot-mix: 50%; }
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .hero-tren { --ot-surface: #FFFFFF; --ot-fg: #121417; --ot-muted: #3F444B; --ot-chip: #F2F0EA; --ot-hint: #5A5F66; --ot-border: #6B7078; --ot-mix: 50%; } }
+:root[data-theme="light"] .hero-tren { --ot-surface: #FFFFFF; --ot-fg: #121417; --ot-muted: #3F444B; --ot-chip: #F2F0EA; --ot-hint: #5A5F66; --ot-border: #6B7078; --ot-mix: 50%; --ot-frame: transparent; --ot-frame-shadow: none; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .hero-tren { --ot-surface: #FFFFFF; --ot-fg: #121417; --ot-muted: #3F444B; --ot-chip: #F2F0EA; --ot-hint: #5A5F66; --ot-border: #6B7078; --ot-mix: 50%; --ot-frame: transparent; --ot-frame-shadow: none; } }
 /* v11 · más ancho en PC y subtítulo del mapa */
 :root { --content-max: 84rem; }
 .ml-sub { margin: 8px 0 0; font-size: 16px; line-height: 1.45; color: var(--ml-muted); }
@@ -792,3 +792,9 @@ html { scroll-padding-top: var(--space-4); }
 .bullet-h { background: var(--route-h); color: var(--on-route-h); }
 .btn-h { background: var(--route-h); color: var(--on-route-h); }
 .btn-h:hover { background: var(--route-h); color: var(--on-route-h); box-shadow: 3px 3px 0 var(--color-fg); }
+
+/* v18 · Filtro de proyectos por línea */
+.car-filtro { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 var(--space-3); font-weight: 700; }
+.car-filtro[hidden] { display: none; }
+.car-filtro-btn { min-height: 40px; padding: 0 16px; border-radius: 20px; border: 2px solid currentColor; background: transparent; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+.route[hidden] { display: none !important; }
