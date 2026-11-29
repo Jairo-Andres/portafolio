@@ -774,3 +774,12 @@ html { scroll-padding-top: var(--space-4); }
 }
 @media (prefers-reduced-motion: reduce) { .ml-panel, .ml-btn::after { animation: none !important; } }
 @media (min-width: 900px) { .ml-ogrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ml-ocard:first-child { grid-row: span 2; } }
+
+/* v16 · Línea M (Medix, trabajo de grado) */
+:root { --route-m: #127A5E; --on-route-m: #FFFFFF; --ink-m: #0F6B52; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --route-m: #3CCB91; --on-route-m: #121417; --ink-m: #7FE0B6; } }
+:root[data-theme="dark"] { --route-m: #3CCB91; --on-route-m: #121417; --ink-m: #7FE0B6; }
+.route--m { --c: var(--route-m); --ink: var(--ink-m); }
+.bullet-m { background: var(--route-m); color: var(--on-route-m); }
+.btn-m { background: var(--route-m); color: var(--on-route-m); }
+.btn-m:hover { background: var(--route-m); color: var(--on-route-m); box-shadow: 3px 3px 0 var(--color-fg); }
