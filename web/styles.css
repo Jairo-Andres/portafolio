@@ -798,3 +798,10 @@ html { scroll-padding-top: var(--space-4); }
 .car-filtro[hidden] { display: none; }
 .car-filtro-btn { min-height: 40px; padding: 0 16px; border-radius: 20px; border: 2px solid currentColor; background: transparent; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
 .route[hidden] { display: none !important; }
+
+/* v19 · Puntos del carrusel en fila y bordes difuminados cuando hay más tarjetas */
+[data-dots] { display: flex; align-items: center; gap: 6px; }
+.car-pista { --fade-l: 0px; --fade-r: 0px; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent 100%); }
+.car-pista.has-more-r { --fade-r: 140px; }
+.car-pista.has-more-l { --fade-l: 28px; }
+@media (max-width: 599px) { .car-pista.has-more-r { --fade-r: 48px; } .car-pista.has-more-l { --fade-l: 24px; } }

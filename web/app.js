@@ -445,6 +445,8 @@ document.querySelectorAll("[data-carousel]").forEach((root) => {
     pos.textContent = `${i + 1} / ${cards.length}`;
     prev.disabled = track.scrollLeft <= 4;
     next.disabled = max <= 4 || alFinal;
+    track.classList.toggle("has-more-l", track.scrollLeft > 4);
+    track.classList.toggle("has-more-r", max > 4 && !alFinal);
   };
   const mover = (dir) => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: reduceMotion.matches ? "auto" : "smooth" });
   prev.addEventListener("click", () => mover(-1));
