@@ -96,14 +96,14 @@
       <header class="routes-head">
         <p class="ja-label section-kicker"><span class="nav-dots" aria-hidden="true"><i class="d-b"></i><i class="d-d"></i><i class="d-q"></i></span> <span data-i18n="routesKicker">Las rutas · Backend, Datos y QA</span></p>
         <h2 id="routes-title" class="ja-display" data-i18n="routesTitle">Proyectos</h2>
-        <p class="section-lead" data-i18n="routesLead">Diez proyectos: cada uno tiene su repositorio y sus pruebas, y se abre desde aquí.</p>
+        <p class="section-lead" data-i18n="routesLead">Once proyectos: cada uno tiene su repositorio y sus pruebas, y se abre desde aquí.</p>
       </header>
 
       <div class="carrusel" data-carousel>
       <div class="car-controles">
         <div class="car-indicador" aria-hidden="true">
           <span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span><span data-dot></span>
-          <span data-count><b data-pos>1 / 10</b> <span class="car-etq" data-i18n="carLabelP">proyectos</span></span>
+          <span data-count><b data-pos>1 / 11</b> <span class="car-etq" data-i18n="carLabelP">proyectos</span></span>
         </div>
         <div class="car-botones">
           <button type="button" class="car-btn car-btn--prev" data-prev aria-label="Proyecto anterior" data-i18n-aria="carPrevP">‹</button>
@@ -143,7 +143,7 @@
       <article class="route route--q ja-card ja-card--raised" aria-labelledby="r-qa">
         <span class="route-letter" aria-hidden="true">Q</span>
         <figure class="route-shot"><img src="capturas/proyecto-qa-automation.webp" alt="Resumen en consola de las pruebas del QA Automation Portfolio" data-i18n-alt="altQA" width="800" height="450" loading="lazy" decoding="async"></figure>
-        <p class="ja-label route-kicker"><span class="ja-bullet bullet-q" aria-hidden="true">Q</span> <span data-i18n="kickerQA">Línea Q · Pruebas de UI y API</span></p>
+        <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--q" aria-hidden="true">Q</span> <span data-i18n="kickerQA">Línea Q · Pruebas de UI y API</span></p>
         <h3 id="r-qa">QA Automation Portfolio</h3>
         <p data-i18n="sumQA">Pruebas automáticas de una tienda en línea de demostración y de una API de reservas de hotel. Las de interfaz usan Playwright con Page Object Model; las de API cubren autenticación, un flujo CRUD encadenado, validación de esquema y casos negativos. Todo corre en GitHub Actions en cada push y deja reportes HTML. Durante las pruebas encontré y documenté 3 bugs en la API.</p>
         <dl class="facts route-facts"><div><dt data-i18n="rfQA1">Pruebas de UI</dt><dd>15</dd></div><div><dt data-i18n="rfQA2">Peticiones de API</dt><dd>16</dd></div><div><dt data-i18n="rfQA3">Aserciones de API</dt><dd>28</dd></div><div><dt data-i18n="rfQA4">Bugs documentados</dt><dd>3</dd></div></dl>
@@ -227,6 +227,21 @@
           <a class="ja-btn ja-btn--ghost" href="https://github.com/Jairo-Andres/datos-abiertos-citas-api" data-i18n="repo">Código en GitHub</a>
         </div>
       </article>
+      <article class="route route--b ja-card ja-card--raised" aria-labelledby="r-pa">
+        <span class="route-letter" aria-hidden="true">B</span>
+        <figure class="route-shot"><img src="capturas/proyecto-personapi.webp" alt="Endpoints de personapi-dotnet en consola" data-i18n-alt="altPA" width="800" height="450" loading="lazy" decoding="async"></figure>
+        <p class="ja-label route-kicker"><span class="ja-bullet ja-bullet--b" aria-hidden="true">B</span> <span data-i18n="kickerPA">Línea B · API en .NET</span></p>
+        <h3 id="r-pa">personapi-dotnet</h3>
+        <p data-i18n="sumPA">API REST y vistas web para gestionar personas, estudios, profesiones y teléfonos, con operaciones CRUD sobre SQL Server mediante Entity Framework Core. Se documenta con Swagger y corre en Docker. Laboratorio de Arquitectura de Software.</p>
+        <dl class="facts route-facts"><div><dt data-i18n="rfPA1">Entidades</dt><dd>4</dd></div><div><dt data-i18n="rfPA2">Framework</dt><dd>.NET 8</dd></div></dl>
+        <ul class="stack" aria-label="Tecnologías" data-i18n-aria="stack">
+          <li>C#</li><li>ASP.NET Core 8</li><li>Entity Framework Core</li><li>SQL Server</li><li>Swagger</li><li data-ic="docker">Docker</li>
+        </ul>
+        <div class="route-links">
+          <a class="ja-btn ja-btn--primary" href="https://github.com/Jairo-Andres/personapi-dotnet" data-i18n="repo">Código en GitHub</a>
+        </div>
+      </article>
+      
       <article class="route route--d ja-card ja-card--raised" aria-labelledby="r-d">
         <span class="route-letter" aria-hidden="true">D</span>
         <figure class="route-shot"><img src="capturas/proyecto-sala.webp" alt="Captura de La sala de espera: turnero con el promedio de días de espera" data-i18n-alt="altD" width="640" height="360" loading="lazy" decoding="async"></figure>
