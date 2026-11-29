@@ -38,7 +38,7 @@ const EN = {
   sumM: "Voice-based medical appointments with AI: patients talk to an Android app, the backend transcribes the audio, understands what they want (book, cancel or reschedule) and books the appointment against simulated clinic schedules using the HL7 FHIR R4 standard. It includes a web portal to manage patients, appointments and audit logs. Capstone project by a team of four at Pontificia Universidad Javeriana.",
   rfM1: "System services", rfM2: "Health standard", rfM3: "Team members", rfM4: "Recognition", rfM4v: "Honorable Mention",
   repoM: "See the repositories",
-  verTodos: "See all",
+  verTodos: "Original order",
   kickerPA: "Line B · .NET API",
   sumPA: "REST API and web views to manage people, studies, professions and phone numbers, with CRUD operations on SQL Server through Entity Framework Core. Documented with Swagger and runs on Docker. Software Architecture lab.",
   rfPA1: "Entities", rfPA2: "Framework",
@@ -48,7 +48,7 @@ const EN = {
   rfQA1: "UI tests", rfQA2: "API requests", rfQA3: "API assertions", rfQA4: "Documented bugs",
   altQA: "Console summary of the QA Automation Portfolio tests",
   kickerCB: "Line H · Second International Hackathon",
-  sumCB: "Web store for coffee and cocoa from producer communities, with a cart, payments and batch traceability on the Solana blockchain. Built by a nine-person team at the Second International Hackathon; I was part of the IT management team.",
+  sumCB: "Web store for coffee and cocoa from producer communities, with a cart, payments and batch traceability on the Solana blockchain. Built by a six-person team at the Second International Hackathon; I was part of the IT management team.",
   rfCB1: "Team members", rfCB2: "Blockchain",
   altCB: "ChocoByte coffee and cocoa products",
   kickerTT: "Line H · First hackathon",
@@ -452,8 +452,9 @@ document.querySelectorAll("[data-carousel]").forEach((root) => {
   track.addEventListener("scroll", update, { passive: true });
   addEventListener("resize", update);
   root.filtrar = (linea) => {
-    all.forEach((c) => { c.hidden = !!linea && !(c.dataset.lineas || "").split(" ").includes(linea); });
-    cards = all.filter((c) => !c.hidden);
+    const es = (c) => !!linea && (c.dataset.lineas || "").split(" ").includes(linea);
+    cards = linea ? [...all.filter(es), ...all.filter((c) => !es(c))] : all;
+    cards.forEach((c) => { track.appendChild(c); c.classList.toggle("is-linea", es(c)); });
     track.scrollLeft = 0;
     buildDots();
     update();
@@ -474,7 +475,7 @@ document.querySelectorAll("[data-carousel]").forEach((root) => {
     bar.hidden = !actual;
     if (!actual) return;
     const en = document.documentElement.lang === "en";
-    txt.textContent = (en ? "Showing projects on the line: " : "Mostrando proyectos de la línea: ") + NOMBRES[actual][en ? 1 : 0];
+    txt.textContent = (en ? "First, the projects on the line: " : "Primero los proyectos de la línea: ") + NOMBRES[actual][en ? 1 : 0];
   };
   const filtrar = (l) => { actual = l; car.filtrar(l); pintar(); };
   document.addEventListener("click", (e) => {

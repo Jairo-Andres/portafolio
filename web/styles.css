@@ -734,8 +734,8 @@ html { scroll-padding-top: var(--space-4); }
 :root[data-theme="light"] .ml-panel, :root[data-theme="light"] .ml-chip { box-shadow: 0 0 0 1px #E2DED4; }
 @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .ml-panel, :root:not([data-theme="dark"]) .ml-chip { box-shadow: 0 0 0 1px #E2DED4; } }
 /* Panel del hero (Shadow DOM) en modo claro */
-:root[data-theme="light"] .hero-tren { --ot-surface: #FFFFFF; --ot-fg: #121417; --ot-muted: #3F444B; --ot-chip: #F2F0EA; --ot-hint: #5A5F66; --ot-border: #6B7078; --ot-mix: 50%; --ot-frame: transparent; --ot-frame-shadow: none; }
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .hero-tren { --ot-surface: #FFFFFF; --ot-fg: #121417; --ot-muted: #3F444B; --ot-chip: #F2F0EA; --ot-hint: #5A5F66; --ot-border: #6B7078; --ot-mix: 50%; --ot-frame: transparent; --ot-frame-shadow: none; } }
+:root[data-theme="light"] .hero-tren { --ot-surface: #FFFFFF; --ot-fg: #121417; --ot-muted: #3F444B; --ot-chip: #F2F0EA; --ot-hint: #5A5F66; --ot-border: #6B7078; --ot-mix: 50%; --ot-frame: transparent; --ot-frame-shadow: none; --ot-clip: inset(0 1% 1.4% 1% round 12px 12px 8px 8px); }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .hero-tren { --ot-surface: #FFFFFF; --ot-fg: #121417; --ot-muted: #3F444B; --ot-chip: #F2F0EA; --ot-hint: #5A5F66; --ot-border: #6B7078; --ot-mix: 50%; --ot-frame: transparent; --ot-frame-shadow: none; --ot-clip: inset(0 1% 1.4% 1% round 12px 12px 8px 8px); } }
 /* v11 · más ancho en PC y subtítulo del mapa */
 :root { --content-max: 84rem; }
 .ml-sub { margin: 8px 0 0; font-size: 16px; line-height: 1.45; color: var(--ml-muted); }
