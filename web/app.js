@@ -443,16 +443,18 @@ document.querySelectorAll("[data-carousel]").forEach((root) => {
     const i = alFinal ? cards.length - 1 : Math.min(cards.length - 1, Math.round(track.scrollLeft / step()));
     dots.forEach((d, k) => d.classList.toggle("is-active", k === i));
     pos.textContent = `${i + 1} / ${cards.length}`;
+    const tb = track.getBoundingClientRect(), pad = parseFloat(getComputedStyle(track).paddingLeft) || 0;
+    all.forEach((c) => { const b = c.getBoundingClientRect(); c.classList.toggle("is-side", b.left < tb.left + pad - 8 || b.right > tb.right - pad + 8); });
     prev.disabled = track.scrollLeft <= 4;
     next.disabled = max <= 4 || alFinal;
-    track.classList.toggle("has-more-l", track.scrollLeft > 4);
-    track.classList.toggle("has-more-r", max > 4 && !alFinal);
   };
-  const mover = (dir) => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: reduceMotion.matches ? "auto" : "smooth" });
+  const mover = (dir) => track.scrollBy({ left: dir * step(), behavior: reduceMotion.matches ? "auto" : "smooth" });
   prev.addEventListener("click", () => mover(-1));
   next.addEventListener("click", () => mover(1));
   track.addEventListener("scroll", update, { passive: true });
   addEventListener("resize", update);
+  const pad = () => { track.style.scrollPaddingInline = getComputedStyle(track).paddingLeft; };
+  pad(); addEventListener("resize", pad);
   root.filtrar = (linea) => {
     const es = (c) => !!linea && (c.dataset.lineas || "").split(" ").includes(linea);
     cards = linea ? [...all.filter(es), ...all.filter((c) => !es(c))] : all;
