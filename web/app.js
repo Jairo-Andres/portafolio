@@ -32,7 +32,7 @@ const EN = {
   stQ1: "30 .gov.co websites",
   stQ4: "Weekly ranking",
   routesTitle: "Projects",
-  routesKicker: "The routes · Backend, Data and QA",
+  routesKicker: "The routes · Full-stack, Data & AI and QA",
   routesLead: "Eleven projects: each one has its own repository and tests, and opens from here.",
   kickerM: "Line M · Capstone project with Honorable Mention",
   sumM: "Voice-based medical appointments with AI: patients talk to an Android app, the backend transcribes the audio, understands what they want (book, cancel or reschedule) and books the appointment against simulated clinic schedules using the HL7 FHIR R4 standard. It includes a web portal to manage patients, appointments and audit logs. Capstone project by a team of four at Pontificia Universidad Javeriana.",
@@ -202,6 +202,7 @@ function remember(el, key, value) {
 function apply(lang) {
   const en = lang === "en";
   document.documentElement.lang = lang;
+  document.title = en ? "Jairo Sierra · Full-stack, Data & AI and QA" : "Jairo Sierra · Full-stack, Datos e IA y QA";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const es = remember(el, "text", el.textContent);
