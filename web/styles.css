@@ -765,7 +765,7 @@ html { scroll-padding-top: var(--space-4); }
 .mapa-lineas.is-auto .ml-btn[aria-pressed="true"] { position: relative; overflow: hidden; }
 .mapa-lineas.is-auto .ml-btn[aria-pressed="true"]::after { content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: currentColor; opacity: .5; transform-origin: left; animation: mlProg 5s linear; }
 @keyframes mlProg { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-.mapa-lineas.is-paused *, .mapa-lineas[data-hover] .ml-btn::after { animation-play-state: paused !important; }
+.mapa-lineas.is-paused * { animation-play-state: paused !important; }
 @media (max-width: 899px) {
   .ml-mtabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .mapa-lineas[data-selm="O"] [data-mline="O"] { display: flex; gap: 12px; }

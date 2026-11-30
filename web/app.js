@@ -48,7 +48,7 @@ const EN = {
   rfQA1: "UI tests", rfQA2: "API requests", rfQA3: "API assertions", rfQA4: "Documented bugs",
   altQA: "Console summary of the QA Automation Portfolio tests",
   kickerCB: "Line H · Second International Hackathon",
-  sumCB: "Web store for coffee and cocoa from producer communities, with a cart, payments and batch traceability on the Solana blockchain. Built by a nine-person team at the Second International Hackathon; I was part of the IT management team.",
+  sumCB: "Web store for coffee and cocoa from producer communities, with a cart, payments and batch traceability on the Solana blockchain. Built by a six-person team at the Second International Hackathon; I was part of the IT management team.",
   rfCB1: "Team members", rfCB2: "Blockchain",
   altCB: "ChocoByte coffee and cocoa products",
   kickerTT: "Line H · First hackathon",
@@ -507,11 +507,9 @@ document.querySelectorAll("[data-carousel]").forEach((root) => {
   const ORDEN = ["all", "F", "D", "Q", "O"], ORDENM = ["F", "D", "Q", "O"];
   const stop = () => { auto = false; sec.classList.remove("is-auto"); };
   [...web, ...mov].forEach((b) => b.addEventListener("click", (e) => { if (e.isTrusted) stop(); }));
-  sec.addEventListener("pointerenter", () => { sec.dataset.hover = "1"; });
-  sec.addEventListener("pointerleave", () => { delete sec.dataset.hover; });
   if (auto) sec.classList.add("is-auto");
   setInterval(() => {
-    if (!auto || !visible || document.hidden || sec.dataset.hover || sec.contains(document.activeElement)) return;
+    if (!auto || !visible || document.hidden) return;
     n++;
     pick("data-sel", "data-pick", web, ORDEN[n % ORDEN.length]);
     pick("data-selm", "data-pickm", mov, ORDENM[n % ORDENM.length]);
