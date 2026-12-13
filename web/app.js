@@ -37,6 +37,7 @@ const EN = {
   kickerM: "Line M · Capstone project with Honorable Mention",
   sumM: "Voice-based medical appointments with AI: patients talk to an Android app, the backend transcribes the audio, understands what they want (book, cancel or reschedule) and books the appointment against simulated clinic schedules using the HL7 FHIR R4 standard. It includes a web portal to manage patients, appointments and audit logs. Capstone project by a team of four at Pontificia Universidad Javeriana.",
   rfM1: "System services", rfM2: "Health standard", rfM3: "Team members", rfM4: "Recognition", rfM4v: "Honorable Mention",
+  demoM: "Try the demo",
   repoM: "See the repositories",
   verTodos: "Original order",
   kickerPA: "Line B · .NET API",
