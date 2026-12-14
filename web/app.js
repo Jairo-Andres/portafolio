@@ -172,7 +172,7 @@ const EN = {
   rfD3: "Data since",
   rfD4: "Tests (Vitest + pytest)",
   tAxe0: "0 axe violations (WCAG 2.2 AA)",
-  altQ: "Screenshot of Radar .gov.co: 3D radar of the websites, average score and weekly charts",
+  altQ: "Screenshot of Radar .gov.co: flat radar view of the websites, average score and weekly charts",
   altD: "Screenshot of The waiting room: queue display with the average waiting days",
   altX: "Screenshot of MiTiendaW: the Manos de Barro sample store with its product catalog",
   carLabelG: "games",
