@@ -823,3 +823,13 @@ html { scroll-padding-top: var(--space-4); }
 }
 @media (min-width: 1000px) and (prefers-reduced-motion: reduce) { #rutas .car-pista > .route { transition: none; } }
 html, body { overflow-x: clip; }
+
+/* Línea V · VIASoft-CO (cian petróleo #0E7490) */
+:root { --route-v: #0E7490; --on-route-v: #FFFFFF; --ink-v: #0E7490; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --route-v: #22A6C7; --on-route-v: #121417; --ink-v: #7DD3E8; } }
+:root[data-theme="dark"] { --route-v: #22A6C7; --on-route-v: #121417; --ink-v: #7DD3E8; }
+.route--v { --c: var(--route-v); --ink: var(--ink-v); }
+.bullet-v { background: var(--route-v); color: var(--on-route-v); }
+.btn-v { background: var(--route-v); color: var(--on-route-v); }
+.btn-v:hover { background: var(--route-v); color: var(--on-route-v); box-shadow: 3px 3px 0 var(--color-fg); }
+.route-privado { align-self: center; font-size: var(--text-sm, 0.875rem); color: var(--color-fg-muted, inherit); font-style: italic; }
