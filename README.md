@@ -1,111 +1,91 @@
 # Portafolio · Jairo Sierra
 
-**Español** · [English](#english)
+[![Sitio](https://img.shields.io/badge/sitio-portafolio--jairo--sierra-121417?logo=vercel&logoColor=white)](https://portafolio-jairo-sierra.vercel.app)
+[![Accesibilidad](https://img.shields.io/badge/WCAG_2.1_AA-axe--core-663399)](docs/OPERACION.md#verificación)
 
-Sitio central del portafolio. La cabecera lleva a tres secciones: **Inicio**, **Proyectos** (las rutas B, D, Q y BQ) y **Juegos** (líneas F, G y 3D). Cada proyecto es una línea de un mismo sistema (identidad visual "Rutas"):
+**Full-stack, Datos e IA y QA como líneas de un mismo mapa.** Cada proyecto es una estación con su problema, sus tecnologías, su demo y su código.
 
-| Línea | Proyecto | Dónde se ve | Repo |
-|---|---|---|---|
-| **B** Backend | API de oportunidad de citas | enlace a https://datos-abiertos-citas-api.onrender.com (y `/api` redirige allí) | [datos-abiertos-citas-api](https://github.com/Jairo-Andres/datos-abiertos-citas-api) |
-| **D** Datos | La sala de espera | `/sala/` (rewrite a https://sala-de-espera-bice.vercel.app) | [sala-de-espera](https://github.com/Jairo-Andres/sala-de-espera) |
-| **Q** QA | Radar .gov.co | `/radar/` (rewrite a https://radar-gov-co.vercel.app) | [radar-gov-co](https://github.com/Jairo-Andres/radar-gov-co) |
-| **BQ** Transbordo | MiTiendaW (catálogo con pedidos por WhatsApp) | enlace a https://catalogo-whatsapp-sandy.vercel.app (Next.js usa rutas absolutas, por eso no va como rewrite) | [catalogo-whatsapp](https://github.com/Jairo-Andres/catalogo-whatsapp) |
-| **IA** Datos e IA | Tamiz Mail AI (ordena Gmail con reglas e IA) | enlace a https://tamiz-mail-demo.onrender.com | [tamiz-mail-ai](https://github.com/Jairo-Andres/tamiz-mail-ai) |
-| **F** Frontend · juego | Atínele (juego diario colombiano) | enlace a https://atinele.vercel.app | [atinele](https://github.com/Jairo-Andres/atinele) |
-| **G** Juego en tiempo real | La mina sin fondo | enlace a https://mina-sin-fondo.vercel.app | mina-sin-fondo (privado) |
-| **3D** Cooperativo | TrailMates (beta en desarrollo) | enlace a https://trailmates-beta.vercel.app | trailmates (privado) |
+[**Abrir el portafolio**](https://portafolio-jairo-sierra.vercel.app) · [English](#english)
 
-Cada proyecto sigue con su propio repo, workflows, README y despliegue. Este repo solo tiene la portada y las reglas de `vercel.json`.
+| Escritorio | Celular |
+|---|---|
+| <img src="docs/img/inicio.webp" alt="Portada del portafolio en modo claro: tres oficinas ilustradas, Full-stack, Datos e IA y QA, sobre una estación de metro" width="620"> | <img src="docs/img/inicio-movil.webp" alt="Portada del portafolio en un celular, en modo oscuro" width="200"> |
 
-### Decisiones
+## Proyectos
 
-- **HTML + CSS + JS estático, sin build.** Es una sola página; Vite o React no aportan nada aquí y un build menos es una cosa menos que se puede caer. Vercel publica la carpeta `web/` tal cual.
-- **Rewrites en vez de copiar los proyectos.** `/sala/*` y `/radar/*` se sirven desde sus despliegues actuales, así que cada proyecto se actualiza solo en su repo y aparece aquí sin tocar nada.
-- **`/sala` y `/radar` sin barra final redirigen a `/sala/` y `/radar/`.** Ambos proyectos cargan sus recursos con rutas relativas (`./assets/...`, `data/...`); sin la barra el navegador los pediría en la raíz y la página saldría rota.
-- **Identidad común sin modificar.** `web/tokens.css`, `web/components.css`, `favicon.*`, iconos y `marca/` son copias exactas de las que usa `radar-gov-co/web`. Los estilos propios van aparte en `web/styles.css`.
-- **ES/EN** con `?lang=en` o el botón EN/ES; los enlaces a la Sala y al Radar conservan el idioma. Modo claro/oscuro según el sistema, mobile-first y `prefers-reduced-motion` (el "tren" del mapa de líneas no se mueve).
+| Línea | Proyecto | Qué es | Enlaces |
+|:---:|---|---|---|
+| **M** | Medix | Citas médicas por voz con IA. Trabajo de grado con Mención de Honor | [Demo](https://medix-ia-demo.vercel.app) · [Código](https://github.com/orgs/G11-Medix/repositories) |
+| **V** | VIASoft-CO | CRM para escuelas de conducción, en uso real | [Sitio](https://viasoft-co.pages.dev) |
+| **D** | Veta | Analítica comercial con Power BI, Airflow y Blazor | [Demo](https://veta-analitica.vercel.app) · [Código](https://github.com/Jairo-Andres/veta-analitica-comercial) |
+| **IA** | Tamiz Mail AI | Ordena Gmail con reglas e IA, sin exponer datos sensibles | [Demo](https://tamiz-mail-demo.onrender.com) · [Código](https://github.com/Jairo-Andres/tamiz-mail-ai) |
+| **IA** | Lucas AI | Bot de WhatsApp para registrar gastos | [Demo](https://finanzas-whatsapp-ia.onrender.com/demo) · [Código](https://github.com/Jairo-Andres/Lucas-ai-whatsapp-finance) |
+| **W3** | Bitajón Stellar | Donaciones con trazabilidad en blockchain, en equipo | [Demo](https://bitajon-demo.vercel.app) · [Código](https://github.com/Bitajon/bitajon-stellar) |
+| **D** | La sala de espera | Cuántos días espera un paciente por una cita médica | [Demo](https://portafolio-jairo-sierra.vercel.app/sala/) · [Código](https://github.com/Jairo-Andres/sala-de-espera) |
+| **B** | API de citas | ETL y API REST sobre datos abiertos de salud | [API](https://datos-abiertos-citas-api.onrender.com) · [Código](https://github.com/Jairo-Andres/datos-abiertos-citas-api) |
+| **BQ** | MiTiendaW | Catálogos con pedidos por WhatsApp | [Sitio](https://catalogo-whatsapp-sandy.vercel.app) · [Código](https://github.com/Jairo-Andres/catalogo-whatsapp) |
+| **Q** | Radar .gov.co | Auditoría semanal de 61 portales públicos | [Radar](https://portafolio-jairo-sierra.vercel.app/radar/) · [Código](https://github.com/Jairo-Andres/radar-gov-co) |
+| **Q** | QA Automation Portfolio | Pruebas web, móvil, de API y de base de datos | [Reporte](https://jairo-andres.github.io/qa-automation-portfolio/) · [Código](https://github.com/Jairo-Andres/qa-automation-portfolio) |
+| **B** | personapi-dotnet | API REST y páginas web en ASP.NET Core 10 | [Demo](https://personapi-dotnet.azurewebsites.net/PersonaView) · [Código](https://github.com/Jairo-Andres/personapi-dotnet) |
+| **H** | ChocoByte | Tienda con trazabilidad en Solana, de una hackatón | [Código](https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte) |
+| **H** | TuristicApp | App Android de turismo, de mi primera hackatón | [Código](https://github.com/Jairo-Andres/Entrega02_Hackaton) |
 
-- **Capturas de los juegos en `web/capturas/`** (WebP, unos 140 KB en total, con carga diferida). Si un juego cambia mucho, se reemplaza la imagen con el mismo nombre.
+**Juegos:** [Atínele](https://atinele.vercel.app) ([código](https://github.com/Jairo-Andres/atinele)), [La mina sin fondo](https://mina-sin-fondo.vercel.app) y [TrailMates](https://trailmates-beta.vercel.app), en beta. Los dos últimos tienen el código privado.
 
-### Estructura
+## Tecnologías
 
-```
-web/                  lo que se publica (index.html, styles.css, app.js, identidad común)
-vercel.json           redirects y rewrites
-scripts/servidor-local.mjs   imita vercel.json en local (redirects + proxy)
-scripts/verificar.mjs        capturas 390/1280 px, axe WCAG 2.1 AA y prueba de los rewrites
-docs/capturas/        capturas y resultado.json de la última verificación
-```
+| Parte | Con qué |
+|---|---|
+| Sitio | HTML, CSS y JavaScript, sin frameworks ni compilación |
+| Calidad | Playwright · axe-core (WCAG 2.1 AA) |
+| Publicación | Vercel, con *rewrites* hacia otros proyectos |
 
-### Correrlo y verificarlo en local
+Es bilingüe (ES/EN), tiene modo claro y oscuro, se diseñó primero para el celular y respeta `prefers-reduced-motion`.
+
+## Decisiones
+
+- **Sin compilación.** Es una sola página: una herramienta menos es una cosa menos que se puede romper.
+- **Los proyectos no se copian.** `/sala/` y `/radar/` se sirven desde sus propios despliegues, así que se actualizan solos.
+- **Una identidad común.** Colores, tipografía y componentes son los mismos en el portafolio, la Sala, el Radar y Atínele.
+
+El porqué de cada una y los fallos frecuentes están en [Operación](docs/OPERACION.md).
+
+## Correrlo en local
 
 Requisitos: Node 18 o superior.
 
 ```bash
 npm install
-npm run dev                  # http://localhost:4321, /sala/ y /radar/ van a Vercel
-npm run dev -- --local       # /sala/ y /radar/ salen de ../sala-de-espera/dist y ../radar-gov-co
-npm run verificar -- --local # capturas + axe + rewrites (necesita `npm run build` en sala-de-espera)
+npm run dev          # http://localhost:4321
+npm run verificar    # capturas, accesibilidad y rutas
 ```
 
-Última verificación (2026-10-05, modo `--local`): **axe 0 incumplimientos** WCAG 2.1 A/AA en 8 combinaciones (390 y 1280 px, claro y oscuro, ES y EN), sin desborde horizontal, y `/sala/` y `/radar/` cargan todos sus recursos.
+## Estructura
 
-### Despliegue (pasos para Jairo)
+```
+web/                          lo que se publica: página, estilos e identidad
+vercel.json                   redirecciones y rewrites
+scripts/servidor-local.mjs    imita vercel.json en local
+scripts/verificar.mjs         capturas, axe y comprobación de rutas
+docs/                         operación, imágenes y última verificación
+```
 
-1. **Subir primero el commit pendiente de `sala-de-espera`** ("Rutas relativas para servir la sala también bajo /sala/ del portafolio") con GitHub Desktop y esperar a que Vercel lo publique. Sin ese commit, `/sala/` carga el HTML pero no su CSS ni su JS (la versión publicada hoy pide `/assets/...` en la raíz).
-2. En GitHub Desktop: *File → Add local repository* → esta carpeta `portafolio` → *Publish repository* (nombre sugerido: `portafolio`, público).
-3. En Vercel: *Add New → Project* → importar el repo `portafolio`. Framework: **Other**. No hay que cambiar nada más: `vercel.json` ya define que no hay build y que se publica `web/`.
-4. Abrir la URL que asigne Vercel y probar `/`, `/sala`, `/radar` y la pestaña API. Si quieres un nombre corto (por ejemplo `jairo-sierra.vercel.app`), cámbialo en *Settings → Domains*.
-5. Opcional: poner esa URL en el perfil de GitHub y en LinkedIn (sección Destacados).
+## Derechos
 
-### Qué revisar si algo se cae
-
-| Síntoma | Causa probable | Qué hacer |
-|---|---|---|
-| `/sala/` o `/radar/` sale sin estilos o en blanco | El proyecto pide recursos con rutas absolutas (`/assets/...`) | Revisar que la Sala tenga `base: './'` en `vite.config.mjs` y esté publicada; en la consola del navegador se ven los 404 |
-| `/sala/` o `/radar/` da 404 o error 502 | Cambió la URL del despliegue de ese proyecto o está caído | Abrir la URL directa (tabla de arriba); si cambió, actualizar el `destination` en `vercel.json` |
-| La Sala dice "Cargando datos…" mucho rato | La API de Render (plan gratis) estaba dormida | Esperar hasta un minuto; si no responde, revisar `/health` de la API y su README |
-| La pestaña API tarda en abrir | Mismo motivo: Render despierta la API | Normal en el plan gratis |
-| El Radar muestra datos viejos | El workflow semanal de `radar-gov-co` falló o GitHub lo desactivó tras 60 días sin commits | Revisar la pestaña *Actions* de ese repo |
-| Cambié algo en la Sala o el Radar y no aparece aquí | Los rewrites muestran lo que esté publicado en cada proyecto | Confirmar que el despliegue de ese proyecto terminó; aquí no hay que redesplegar |
+© 2026 Jairo Andrés Sierra. Todos los derechos reservados sobre este sitio, sus textos y su identidad visual. El código de cada proyecto tiene su propia licencia en su repositorio.
 
 ---
 
 ## English
 
-Central portfolio site. The header leads to **Home**, **Projects** and **Games** (Atínele, La mina sin fondo and the TrailMates beta). It presents the three projects as lines of one system (shared "Routes" visual identity): **B** Backend = open-data API (linked, `/api` redirects to it), **D** Data = The waiting room (`/sala/`, rewrite to https://sala-de-espera-bice.vercel.app), **Q** QA = Radar .gov.co (`/radar/`, rewrite to https://radar-gov-co.vercel.app). Each project keeps its own repo, workflows, README and deployment.
+**Full-stack, Data & AI and QA as lines on one map.** Each project is a station with its problem, stack, demo and code. [Open the portfolio](https://portafolio-jairo-sierra.vercel.app/?lang=en).
 
-### Decisions
+- **Plain HTML, CSS and JavaScript, no build step.** It is a single page, so there is one less tool that can break.
+- **Projects are not copied.** `/sala/` and `/radar/` are rewrites to their own deployments, so they stay up to date on their own.
+- **Accessible and bilingual:** WCAG 2.1 AA checks with axe-core, Spanish and English, light and dark mode, and reduced motion.
 
-- **Static HTML + CSS + JS, no build step.** One page doesn't need Vite or React, and one less build is one less thing that can break. Vercel publishes `web/` as is.
-- **Rewrites instead of copying the projects**, so each project updates only in its own repo.
-- **`/sala` and `/radar` redirect to `/sala/` and `/radar/`** because both projects load their assets with relative paths.
-- **Shared identity untouched:** `tokens.css`, `components.css`, favicons and `marca/` are exact copies from `radar-gov-co/web`; site styles live in `web/styles.css`.
-- **ES/EN** via `?lang=en` or the EN/ES button (links to the projects keep the language), light/dark from the system, mobile-first, and `prefers-reduced-motion` is respected.
+Run it with `npm install && npm run dev`, then open http://localhost:4321.
 
-### Run and verify locally
+---
 
-```bash
-npm install
-npm run dev                  # http://localhost:4321, /sala/ and /radar/ proxied to Vercel
-npm run dev -- --local       # /sala/ and /radar/ served from the sibling folders
-npm run verificar -- --local # screenshots + axe + rewrites check
-```
-
-Last check (2026-10-05, `--local`): **0 axe violations** (WCAG 2.1 A/AA) across 390/1280 px, light/dark and ES/EN, no horizontal overflow, and `/sala/` and `/radar/` load all their assets.
-
-### Deployment
-
-1. Push the pending `sala-de-espera` commit (relative asset paths) first and wait for Vercel to publish it; otherwise `/sala/` loads without its CSS and JS.
-2. GitHub Desktop: *Add local repository* → `portafolio` → *Publish repository*.
-3. Vercel: *Add New → Project* → import `portafolio`, framework **Other**. `vercel.json` already sets no build and `web/` as output.
-4. Open the Vercel URL and test `/`, `/sala`, `/radar` and the API tab.
-
-### If something breaks
-
-- **`/sala/` or `/radar/` has no styles:** the project requests absolute paths (`/assets/...`); check Sala's `base: './'` is deployed.
-- **404/502 under `/sala/` or `/radar/`:** that project's URL changed or is down; update `destination` in `vercel.json`.
-- **Slow API or "Loading data…":** Render's free plan was asleep; wait up to a minute and check the API's `/health`.
-- **Stale Radar data:** check the Actions tab of `radar-gov-co` (GitHub disables scheduled workflows after 60 days without commits).
-
-Contact: [linkedin.com/in/jairo-andres31-analyst](https://www.linkedin.com/in/jairo-andres31-analyst)
+[LinkedIn](https://www.linkedin.com/in/jairo-andres31-analyst) · [GitHub](https://github.com/Jairo-Andres)
