@@ -26,7 +26,7 @@
 | **BQ** | MiTiendaW | Catálogos con pedidos por WhatsApp | [Sitio](https://catalogo-whatsapp-sandy.vercel.app) · [Código](https://github.com/Jairo-Andres/catalogo-whatsapp) |
 | **Q** | Radar .gov.co | Auditoría semanal de 61 portales públicos | [Radar](https://portafolio-jairo-sierra.vercel.app/radar/) · [Código](https://github.com/Jairo-Andres/radar-gov-co) |
 | **Q** | QA Automation Portfolio | Pruebas web, móvil, de API y de base de datos | [Reporte](https://jairo-andres.github.io/qa-automation-portfolio/) · [Código](https://github.com/Jairo-Andres/qa-automation-portfolio) |
-| **B** | personapi-dotnet | API REST y páginas web en ASP.NET Core 10 | [Demo](https://personapi-dotnet.azurewebsites.net/PersonaView) · [Código](https://github.com/Jairo-Andres/personapi-dotnet) |
+| **B** | personapi-dotnet | Aplicación completa con Angular, .NET 10 y SQL Server | [Demo](https://personapi-dotnet.azurewebsites.net/app/) · [Código](https://github.com/Jairo-Andres/personapi-dotnet) |
 | **H** | ChocoByte | Tienda con trazabilidad en Solana, de una hackatón | [Código](https://github.com/Segunda-Hackaton-Internacional/Equipo-11-ChocoByte) |
 | **H** | TuristicApp | App Android de turismo, de mi primera hackatón | [Código](https://github.com/Jairo-Andres/Entrega02_Hackaton) |
 
