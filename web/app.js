@@ -53,7 +53,7 @@ const EN = {
   repoM: "See the repositories",
   verTodos: "Original order",
   kickerPA: "Line B · Full stack with Angular and .NET",
-  sumPA: "A complete application to manage people, studies, professions and phone numbers: Angular interface, .NET 10 API and SQL Server on Azure. I picked up this Software Architecture lab again as a legacy project: I documented and fixed its bugs, and added roles, a change history and charts. Each ID card carries security lines drawn from its ID number. With every change, a browser walks through the app on desktop and mobile.",
+  sumPA: "A complete application to manage people, studies, professions and phone numbers: Angular interface, .NET 10 API and SQL Server on Azure. I picked up this Software Architecture lab again as a legacy project: I documented and fixed its bugs, and added accounts with roles, a change history and charts. Each ID card carries security lines drawn from its ID number. Every change is tested in Chromium, Firefox and Safari, on desktop and mobile.",
   rfPA1: "Tests", rfPA2: "Interface",
   notePA: "User “lector”, password “Lector-2026”. Free plan: the demo can take a minute or two to open.",
   demoPA: "Try the demo",
