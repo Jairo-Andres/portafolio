@@ -10,9 +10,10 @@ Sitio central del portafolio. La cabecera lleva a tres secciones: **Inicio**, **
 | **D** Datos | La sala de espera | `/sala/` (rewrite a https://sala-de-espera-bice.vercel.app) | [sala-de-espera](https://github.com/Jairo-Andres/sala-de-espera) |
 | **Q** QA | Radar .gov.co | `/radar/` (rewrite a https://radar-gov-co.vercel.app) | [radar-gov-co](https://github.com/Jairo-Andres/radar-gov-co) |
 | **BQ** Transbordo | MiTiendaW (catálogo con pedidos por WhatsApp) | enlace a https://catalogo-whatsapp-sandy.vercel.app (Next.js usa rutas absolutas, por eso no va como rewrite) | [catalogo-whatsapp](https://github.com/Jairo-Andres/catalogo-whatsapp) |
+| **IA** Datos e IA | Tamiz Mail AI (ordena Gmail con reglas e IA) | enlace a https://tamiz-mail-demo.onrender.com | [tamiz-mail-ai](https://github.com/Jairo-Andres/tamiz-mail-ai) |
 | **F** Frontend · juego | Atínele (juego diario colombiano) | enlace a https://atinele.vercel.app | [atinele](https://github.com/Jairo-Andres/atinele) |
-| **G** Juego en tiempo real | La mina sin fondo | enlace a https://mina-sin-fondo.vercel.app | [mina-sin-fondo](https://github.com/Jairo-Andres/mina-sin-fondo) |
-| **3D** Cooperativo | TrailMates (beta en desarrollo) | enlace a https://trailmates-beta.vercel.app | [trailmates](https://github.com/Jairo-Andres/trailmates) |
+| **G** Juego en tiempo real | La mina sin fondo | enlace a https://mina-sin-fondo.vercel.app | mina-sin-fondo (privado) |
+| **3D** Cooperativo | TrailMates (beta en desarrollo) | enlace a https://trailmates-beta.vercel.app | trailmates (privado) |
 
 Cada proyecto sigue con su propio repo, workflows, README y despliegue. Este repo solo tiene la portada y las reglas de `vercel.json`.
 
